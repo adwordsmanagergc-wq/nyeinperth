@@ -65,13 +65,14 @@
       "budget",
       "river"
     ],
-    "price_from": 89,
-    "price_text": "$89pp 4-course menu; drinks +$65 or +$90 (2025 prices, TBC)",
-    "time": "Two-hour sittings from 4:00pm to 10:00pm (2025)",
+    "price_from": 95,
+    "price_text": "$95pp 4-course set menu; kids $30; drinks +$70 (Chandon) or +$95 (Moët) (2026 prices)",
+    "time": "Two-hour sittings from 4:00pm, last sitting 11:15pm",
     "includes": [
-      "Four-course set menu: canapé, shared entrée, choice of main, shared dessert",
-      "Optional Chandon or Moët drinks packages",
-      "Front-row position for the Elizabeth Quay fireworks"
+      "Four-course set menu at low kee: canapé, shared entrée, choice of main, shared dessert",
+      "Kids' option $30pp",
+      "Optional 2-hour Silver Sip (Chandon) or Golden Age (Moët) free-flow drinks packages",
+      "Views of the 8:30pm and midnight Elizabeth Quay fireworks"
     ],
     "fireworks": "Both 8:30pm & midnight",
     "age": "All ages",
@@ -117,20 +118,20 @@
       "fine-dining",
       "dining"
     ],
-    "price_from": 195,
-    "price_text": "$195 early sitting or $315 late sitting (2025 prices, TBC)",
-    "time": "5:30pm or 8:30pm sittings (2025)",
+    "price_from": 290,
+    "price_text": "$290pp, full prepayment at booking (2026 price)",
+    "time": "Evening; check sitting times with the venue",
     "includes": [
-      "Multi-course NYE set menu",
-      "Live music",
-      "Perth's only revolving restaurant, 33 floors up",
-      "Late sitting runs through the midnight countdown"
+      "Five-course NYE dinner",
+      "Glass of Leeuwin Estate Brut sparkling on arrival",
+      "Two freshly shucked oysters per person",
+      "360° views of Perth from the revolving level 33 dining room"
     ],
     "fireworks": "City views from level 33",
     "age": "Check with venue",
-    "url": "https://www.crestaurant.com.au/events/new-years-eve/",
+    "url": "https://www.crestaurant.com.au/events/",
     "featured": false,
-    "blurb": "Watch the whole city turn beneath you on Perth's revolving restaurant, with a cheaper early sitting or a late one that takes you into 2027."
+    "blurb": "Perth's revolving restaurant serves a five-course NYE dinner 33 floors up, with sparkling and oysters on arrival as the city turns beneath you."
   },
   {
     "slug": "hearth-ritz-carlton-nye",
@@ -143,13 +144,14 @@
       "dining",
       "river"
     ],
-    "price_from": 295,
-    "price_text": "From $295pp (2025 price, TBC)",
-    "time": "Evening; check sitting times with the venue",
+    "price_from": 355,
+    "price_text": "$355pp; optional wine pairing $170; kids' three-course menu $60 (2026)",
+    "time": "From 6:00pm",
     "includes": [
-      "Six-course WA tasting menu (2025: Southwest marron, dry-aged Wagin duck)",
       "Champagne on arrival",
-      "Songbird rooftop bar in the same hotel also runs an NYE party"
+      "Six-course WA produce dinner",
+      "Service pauses for the 8:30pm fireworks on the terrace with oysters and canapés",
+      "Kids' three-course menu available"
     ],
     "fireworks": "Near the Elizabeth Quay shows",
     "age": "Check with venue",
@@ -169,16 +171,17 @@
       "rooftop"
     ],
     "price_from": 195,
-    "price_text": "From $195pp, four or six courses (2025 price, TBC)",
-    "time": "From 5:30pm (2025)",
+    "price_text": "Four courses $195pp or six courses $315pp (2026)",
+    "time": "5:30pm – 11:30pm",
     "includes": [
-      "Four or six-course seasonal set menu",
+      "Four or six-course set menu",
+      "Optional glass or bottle of Champagne on arrival",
       "Drinks on the Wildflower terrace",
-      "State Buildings runs seven venues on NYE, open until 1:30am"
+      "Rooftop views over the city"
     ],
     "fireworks": "Short walk to Elizabeth Quay",
     "age": "Check with venue",
-    "url": "https://statebuildings.com/",
+    "url": "https://statebuildings.com/events/new-years-eve-at-wildflower-26",
     "featured": false,
     "blurb": "Fine dining on the rooftop level of the heritage State Buildings, a five-minute walk from the riverside fireworks."
   },
@@ -194,17 +197,18 @@
       "budget"
     ],
     "price_from": 135,
-    "price_text": "From $135pp adults, $60 kids; Post $155 (2025 prices, TBC)",
-    "time": "From 5:30pm (2025)",
+    "price_text": "Petition 3 courses $135pp; Long Chim $135 adults, $55 kids; Post 4 courses $155, kids $65 (2026)",
+    "time": "From 5:30pm; Pooles Temple open until 1:30am",
     "includes": [
-      "Three-course festive menus at Petition, Wine Merchant and Long Chim",
-      "Four-course Italian dinner at Post",
-      "Kids' pricing at most venues",
-      "Bars open late in the State Buildings"
+      "Three-course dinner at Petition",
+      "Thai feast at Long Chim with a children's menu",
+      "Four-course Italian dinner at Post with kids' menu",
+      "Three-course dinner at Wine Merchant with children's menu",
+      "Bars open late at Pooles Temple"
     ],
     "fireworks": "Short walk to Elizabeth Quay",
     "age": "All ages",
-    "url": "https://statebuildings.com/",
+    "url": "https://statebuildings.com/events/new-years-eve-at-state-buildings",
     "featured": false,
     "blurb": "The more relaxed State Buildings options: Thai at Long Chim, modern bistro at Petition and Italian at Post, with kids' menus for an early family dinner."
   },
@@ -246,19 +250,21 @@
       "fine-dining",
       "dining"
     ],
-    "price_from": 345,
-    "price_text": "Crystal Club from $345; NYE Gala $395 (2025 prices, TBC)",
-    "time": "From 7:30pm (2025 gala)",
+    "price_from": 395,
+    "price_text": "Crystal Club NYE $395pp + fees; restaurant menus priced separately (2026)",
+    "time": "Crystal Club from 7:00pm",
     "includes": [
-      "Crystal Club NYE event with sweeping views",
-      "2025 Gala: three-course menu, unlimited Moët and live bands",
-      "NYE menus at Nobu, Bistro Guillaume, Modo Mio, Silks and more"
+      "Black-tie Crystal Club party on level 15 of Crown Towers",
+      "Flowing Veuve Clicquot and canapés",
+      "Entertainment until midnight",
+      "NYE menus across Crown restaurants and bars",
+      "Crystal Club Countdown hotel package available"
     ],
     "fireworks": "No guaranteed view",
-    "age": "Check with venue",
+    "age": "18+ (Crystal Club)",
     "url": "https://www.crownperth.com.au/whats-on/new-years-eve",
     "featured": false,
-    "blurb": "Perth's biggest all-in-one NYE venue: a gala, a club party and a dozen restaurants under one roof in Burswood."
+    "blurb": "Burswood's all-in-one NYE: a black-tie Champagne party on Crown Towers' 15th floor, plus NYE menus and bars across the resort."
   },
   {
     "slug": "qt-perth-santini-rooftop-nye",
@@ -287,7 +293,7 @@
   },
   {
     "slug": "the-aviary-neon-jungle-nye",
-    "name": "The Aviary Neon Jungle NYE",
+    "name": "The Aviary Club Tropicana NYE",
     "venue": "The Aviary, Level 1, 140 William St",
     "suburb": "Perth CBD",
     "area": "Perth CBD & Elizabeth Quay",
@@ -296,19 +302,20 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 105,
-    "price_text": "First release $105 (2025 price, TBC)",
-    "time": "From 7:00pm (2025)",
+    "price_from": 100,
+    "price_text": "First release $100 (2026)",
+    "time": "Doors 7:00pm; drinks 8:00pm – 11:00pm; party to midnight",
     "includes": [
-      "Three hours of bubbles, house wine and tap beer",
-      "Food stations",
-      "DJs, UV paint and neon styling"
+      "Three-hour beverage package (8–11pm)",
+      "Three food stations",
+      "DJ Ben Renna",
+      "Tropical island theme"
     ],
     "fireworks": "City views",
     "age": "18+",
-    "url": "https://theaviaryperth.com.au/",
+    "url": "https://theaviaryperth.com.au/events/new-years-eve/",
     "featured": false,
-    "blurb": "A CBD rooftop turned into a glowing jungle party, with a drinks package covering the run-up to midnight."
+    "blurb": "A CBD rooftop turned tropical island for Club Tropicana, with a three-hour drinks package and food stations before midnight."
   },
   {
     "slug": "lils-rooftop-nye",
@@ -321,23 +328,24 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 65,
-    "price_text": "$65pp (2025 price, TBC)",
-    "time": "9:00pm – 11:00pm package (2025)",
+    "price_from": 50,
+    "price_text": "Rooftop party $80pp (or $50 non-alcoholic); Hideout dinner $79, with drinks $130 or $165 (2026)",
+    "time": "Rooftop 9:00pm – 11:00pm package (doors 8:30pm); dinner 7:00pm – 9:00pm",
     "includes": [
-      "Two hours of free-flowing wine, sparkling and beer",
-      "DJs",
-      "Cheese wheel pasta"
+      "Two-hour drinks package with wine, sparkling, beer and Limoncello Spritzes",
+      "Rooftop access, cheese wheel and DJs",
+      "Three-course Italian Hideout dinner option",
+      "General bar reservations all night"
     ],
     "fireworks": "City views",
     "age": "18+",
-    "url": "https://lilsrooftopbar.com.au/",
+    "url": "https://lilsrooftopbar.com.au/events/nye/",
     "featured": false,
     "blurb": "A Med-style rooftop in the West End with a short, cheap drinks session that ends in time to walk down for the midnight fireworks."
   },
   {
     "slug": "market-grounds-nye",
-    "name": "Market Grounds NYE Night Market Party",
+    "name": "NYE 2026 Open-Air at Market Grounds, hosted by Will Singe",
     "venue": "Market Grounds, 10 Telethon Ave",
     "suburb": "Perth CBD",
     "area": "Perth CBD & Elizabeth Quay",
@@ -345,19 +353,22 @@
       "party",
       "budget"
     ],
-    "price_from": 20,
-    "price_text": "GA $20 incl. a drink; VIP $89 (2025 prices, TBC)",
-    "time": "4:00pm – 1:00am (2025)",
+    "price_from": 44.9,
+    "price_text": "GA first release $44.90; double pass $76; VIP package $157.60 (2026)",
+    "time": "5:00pm – 2:00am",
     "includes": [
-      "Entry drink with GA",
-      "VIP: three hours of drinks, roaming canapés and upper-level access",
-      "DJs, fire dancers and cage dancers"
+      "Hosted by Will Singe with a live performance",
+      "Outdoor R&B/party stage and indoor house stage",
+      "Roaming performers and cocktail carts",
+      "VIP: three-hour beer and wine package with canapés",
+      "Booths and fire-pit packages",
+      "Midnight countdown with special effects"
     ],
     "fireworks": "No guaranteed view",
     "age": "18+",
-    "url": "https://marketgrounds.com.au/",
+    "url": "https://marketgrounds.com.au/events/nye-2026-open-air/",
     "featured": false,
-    "blurb": "A big, easy CBD beer garden party with a $20 door price and a VIP upgrade if you want the drinks covered."
+    "blurb": "Market Grounds goes open-air for NYE with Will Singe hosting, two stages and VIP drinks packages in the heart of the CBD."
   },
   {
     "slug": "levels-nye-stories-yagan-square",
@@ -394,17 +405,17 @@
       "party",
       "budget"
     ],
-    "price_from": 49,
-    "price_text": "From $49 (2025 price, TBC)",
-    "time": "9:00pm – late (2025)",
+    "price_from": 39,
+    "price_text": "From $39 + transaction fee (2026)",
+    "time": "9:00pm – late",
     "includes": [
-      "Three stages from the basement to the rooftop",
-      "Laneway and front-yard spaces",
-      "DJs all night"
+      "GARBAGE takeover of The Rechabite and Boomroom",
+      "Three stages across four levels",
+      "Roza Terenzi and Supergloss (Berlin)"
     ],
     "fireworks": "No guaranteed view",
     "age": "18+",
-    "url": "https://www.therechabite.com.au/",
+    "url": "https://www.moshtix.com.au/v2/event/garbage-nye-2026/202486",
     "featured": false,
     "blurb": "A heritage Northbridge hall taken over by a three-stage party, from the basement right up to the rooftop."
   },
@@ -419,17 +430,17 @@
       "dining",
       "budget"
     ],
-    "price_from": 49,
-    "price_text": "From $49 entry; dinner packages from $130 (2025 prices, TBC)",
-    "time": "7:00pm – late (2025)",
+    "price_from": 69,
+    "price_text": "Entry $69; restaurant packages (e.g. Servo $169) include entry (2026)",
+    "time": "7:00pm – late",
     "includes": [
-      "Eleven spaces and eight stages",
-      "Venues include The Leederville Hotel, Servo, The Garden, Duende and Lima Cantina",
-      "Optional set-menu and drinks packages that include entry"
+      "13 spaces and 7 stages and dancefloors",
+      "Servo, The Garden, Daisy's, The Leederville Hotel, Electric Lane, Seoul Hoppers, Duende, Lima Cantina, Naber, Soulsbys and Newcastle Street",
+      "Dinner and drinks packages that include block party entry"
     ],
     "fireworks": "No guaranteed view",
     "age": "18+",
-    "url": "https://www.theleedervilleprecinct.com.au/events/nye-block-party-2",
+    "url": "https://www.theleedervilleprecinct.com.au/events/leederville-nye",
     "featured": false,
     "blurb": "One wristband for a whole precinct of bars, with dinner packages if you want a table before the party starts."
   },
@@ -443,23 +454,24 @@
       "dining",
       "party"
     ],
-    "price_from": 50,
-    "price_text": "Courtyard party from about $50–$60; dinner party about $125 (2025 prices, TBC)",
-    "time": "6:00pm – 2:00am",
+    "price_from": 30,
+    "price_text": "Courtyard party from $30 (early release); dinner party priced separately (2026)",
+    "time": "Courtyard 5:00pm – 2:00am",
     "includes": [
-      "Italian set menu with local seafood, pizzas and desserts",
-      "Wine, magnums and cocktails",
-      "Courtyard dance party with DJs"
+      "Italo dinner party set menu with local produce, pizzas and desserts",
+      "Courtyard party with Soulmates, Soul Loop and Charlie Bucket",
+      "Courtyard pizzas and party snacks from 6pm",
+      "Vino, magnums and cocktails"
     ],
     "fireworks": "No view",
     "age": "18+",
-    "url": "https://www.si-paradiso.com/events/paradiso-nye",
+    "url": "https://www.si-paradiso.com/new-years-eve-1",
     "featured": false,
     "blurb": "Beaufort Street's favourite Italian party room: a long dinner followed by a courtyard party that runs well past midnight."
   },
   {
     "slug": "the-court-nye",
-    "name": "The Court NYE Party",
+    "name": "The Court NYE: Disco Inferno",
     "venue": "The Court, 50 Beaufort St",
     "suburb": "Perth",
     "area": "Northbridge & Inner North",
@@ -468,16 +480,16 @@
       "budget"
     ],
     "price_from": 10,
-    "price_text": "First release $10 (2025 price, TBC)",
-    "time": "8:00pm – late (2025)",
+    "price_text": "First release from $10 (2026; early bird sold out)",
+    "time": "8:00pm – late",
     "includes": [
-      "Drag shows",
-      "Balloon drops and confetti cannons",
-      "Pop DJs across the decades"
+      "Drag performances",
+      "DJs in the Beer Garden",
+      "Overflow silent disco"
     ],
     "fireworks": "No view",
     "age": "18+",
-    "url": "https://thecourt.com.au/",
+    "url": "https://thecourt.com.au/events/new-years-eve/",
     "featured": false,
     "blurb": "Perth's best-known LGBTQIA+ pub throws a loud, colourful NYE party at a price that barely registers."
   },
@@ -494,43 +506,44 @@
       "river"
     ],
     "price_from": 35,
-    "price_text": "Garden party $35; bottomless dinner from $75 (2025 prices, TBC)",
-    "time": "7:00pm – 1:00am (2025)",
+    "price_text": "Garden party $35 + bf; bottomless packages $85, $125 or $160 + bf (2026)",
+    "time": "Bottomless 7:30pm – 10:30pm; garden party until late",
     "includes": [
-      "Live music from FELIX The Band and DJ Buda (2025)",
-      "Bottomless package with a three-course share menu and drinks",
+      "Live music from FLYTE The Band and DJ Angry Buda",
+      "Bottomless: three-course share menu and three hours of drinks, with garden party entry",
       "Riverside setting next to Optus Stadium"
     ],
     "fireworks": "City skyline views",
     "age": "18+",
-    "url": "https://www.thecamfieldbar.com.au/",
+    "url": "https://www.thecamfieldbar.com.au/nye",
     "featured": false,
     "blurb": "A huge riverside beer hall next to Optus Stadium, with a cheap garden party or a bottomless dinner package."
   },
   {
     "slug": "royal-on-the-waterfront-nye",
-    "name": "Tropical NYE at The Royal on the Waterfront",
+    "name": "NYE White & Gold Party at The Royal on the Waterfront",
     "venue": "The Royal on the Waterfront, 60 Royal St",
     "suburb": "East Perth",
     "area": "East Perth & Burswood",
     "categories": [
       "party",
-      "budget",
+      "family",
       "river"
     ],
     "price_from": 0,
-    "price_text": "Free entry (2025, TBC)",
-    "time": "6:00pm – late (2025)",
+    "price_text": "Free entry; à la carte dining (bookings until 10pm) (2026)",
+    "time": "7:00pm – 1:00am; DJ from 6:00pm",
     "includes": [
-      "Tropical paradise theme",
-      "DJ and music",
-      "Midnight countdown on Claisebrook Cove"
+      "White and gold theme",
+      "Kids' activities and a 7pm family countdown",
+      "DJ from 6pm to 1am",
+      "Full à la carte menu"
     ],
     "fireworks": "No guaranteed view",
-    "age": "18+ after dark",
-    "url": "https://theroyaleastperth.com/",
+    "age": "All ages (family countdown at 7pm)",
+    "url": "https://theroyaleastperth.com/events/nye-white-gold-party/",
     "featured": false,
-    "blurb": "A free-entry waterfront pub party on Claisebrook Cove. Bring a Hawaiian shirt."
+    "blurb": "A free-entry white-and-gold waterfront party on Claisebrook Cove, with a 7pm family countdown before the DJ takes it to 1am."
   },
   {
     "slug": "gloucester-park-nye-fireworks",
@@ -544,16 +557,17 @@
       "budget"
     ],
     "price_from": 35,
-    "price_text": "Adults $35; concession and 12–17 $20; under 12 free with ticket (2025 prices, TBC)",
+    "price_text": "Online: adults $35, concession and 12–17 $20, under 12 free (ticket required), family $100, + booking fee; higher at the gate (2026)",
     "time": "5:00pm – midnight (2025)",
     "includes": [
-      "Harness racing on the track",
-      "DJ, kids' activities, bars and food trucks",
-      "Gloucester Park's own midnight fireworks"
+      "Live harness racing",
+      "Entertainment, kids' activities, food trucks and music",
+      "Gloucester Park's own midnight fireworks",
+      "Beau Rivage deluxe buffet and drinks packages, or Steelo's buffet"
     ],
     "fireworks": "Own midnight fireworks",
     "age": "All ages",
-    "url": "https://www.gloucesterpark.com.au/",
+    "url": "https://www.gloucesterpark.com.au/events/new-years-eve-gloucester-park/",
     "featured": false,
     "blurb": "A night at the trots with its own midnight fireworks, a short walk from the East Perth train station. No outside food is allowed."
   },
@@ -619,16 +633,16 @@
       "budget"
     ],
     "price_from": 0,
-    "price_text": "Free entry; bottomless 9–11pm $69pp (2025 prices, TBC)",
-    "time": "Until 1:00am (2025)",
+    "price_text": "General reservations all night; bottomless sessions $90pp (2026)",
+    "time": "Open until 1:00am; bottomless 5–7pm or 9–11pm",
     "includes": [
-      "Live music",
-      "Beachfront terrace",
-      "Optional two-hour bottomless cocktails, slushies, beer and wine"
+      "Two-hour bottomless spritz, bubbles, wine and tap beer with share plates",
+      "General reservations available all night",
+      "Beachfront terrace"
     ],
     "fireworks": "No official display",
     "age": "18+ after dark",
-    "url": "https://www.scarboroughbeachbar.com.au/",
+    "url": "https://scarboroughbeachbar.com.au/events/new-years-eve/",
     "featured": false,
     "blurb": "Ring in the new year with the Indian Ocean at your feet. Free entry, with an optional bottomless session before midnight."
   },
@@ -642,18 +656,18 @@
       "dining",
       "budget"
     ],
-    "price_from": 109,
-    "price_text": "$109pp (2025 price, TBC)",
-    "time": "5:30pm – 8:30pm (2025)",
+    "price_from": 85,
+    "price_text": "Packages $85, $125 (Bubbles) or $165 (Champers) (2026)",
+    "time": "Packages 7:30pm – 10:30pm (arrive 7pm); DJ until late",
     "includes": [
-      "Canapés during spritz hour",
-      "Shared mains, including cheese wheel pasta",
-      "Three-hour bottomless beer and wine",
-      "After 8:30pm: $15 pizzas and $15 espresso martinis"
+      "Three-course share-style menu",
+      "Three hours of bottomless drinks",
+      "Soft serve dessert station",
+      "Live music 7–9pm then DJ"
     ],
     "fireworks": "No view",
     "age": "Check with venue",
-    "url": "https://www.goodcompanybar.com.au/whats-on",
+    "url": "https://www.goodcompanybar.com.au/nye",
     "featured": false,
     "blurb": "An early bottomless dinner in the northern suburbs that wraps up in time for wherever you're heading at midnight."
   },
@@ -668,23 +682,24 @@
       "river",
       "budget"
     ],
-    "price_from": 0,
-    "price_text": "Free before 8pm; GA $10–$20; VIP $120 (2025 prices, TBC)",
-    "time": "From 8:00pm (2025)",
+    "price_from": 10,
+    "price_text": "GA $10 first release, $20 second, $25 at door; Riverside Rewind Party $120pp; VIP table $1000 for 10 (2026)",
+    "time": "From 8:00pm",
     "includes": [
-      "Riverside VIP package with three hours of drinks and canapés",
-      "DJs",
-      "Big lawn and terrace on the Swan River"
+      "Midnight fireworks over the river",
+      "DJs and dancefloor",
+      "Riverside Rewind Party: 3 hours bottomless drinks and canapés upstairs, 8–11pm",
+      "Alfresco VIP tables with platter and $500 bar tab"
     ],
-    "fireworks": "River views to the city",
+    "fireworks": "Midnight fireworks over the water",
     "age": "18+",
-    "url": "https://rafflesperth.com.au/",
+    "url": "https://rafflesperth.com.au/events/new-years-eve/",
     "featured": false,
     "blurb": "The famous Art Deco pub on the Applecross foreshore, looking across the river to the city skyline."
   },
   {
     "slug": "sweetwater-rooftop-nye",
-    "name": "Sweetwater Rooftop Masquerade NYE",
+    "name": "Sweetwater Rooftop NYE",
     "venue": "Sweetwater Rooftop Bar, Level 6, 1 Silas St",
     "suburb": "East Fremantle",
     "area": "Fremantle",
@@ -692,19 +707,20 @@
       "party",
       "rooftop"
     ],
-    "price_from": 155,
-    "price_text": "$155pp (2025 price, TBC)",
-    "time": "8:00pm – 1:00am (2025)",
+    "price_from": 119,
+    "price_text": "The Soiree $119pp; The Seated Affair $199pp (2026)",
+    "time": "5:00pm – 1:00am; DJ 7pm–late",
     "includes": [
-      "Masquerade theme",
-      "Roaming canapés and food stations",
-      "Three hours of bubbles, wine and tap beer"
+      "Seated Affair: Feed Me dinner, dessert and two hours of premium bottomless drinks",
+      "Soiree: three hours of bottomless drinks and roaming canapés, 8–11pm",
+      "Live DJ",
+      "River and port views"
     ],
     "fireworks": "River & port views",
     "age": "18+",
-    "url": "https://sweetwaterbarfreo.com.au/",
+    "url": "https://sweetwaterbarfreo.com.au/events/new-years-eve/",
     "featured": false,
-    "blurb": "Fremantle's highest rooftop bar turns into a masquerade party, with river and port views."
+    "blurb": "Fremantle's highest rooftop bar, with a seated feed-me dinner or a canapé soirée, both with bottomless drinks and river and port views."
   },
   {
     "slug": "the-left-bank-nye",
@@ -717,23 +733,23 @@
       "river",
       "budget"
     ],
-    "price_from": 90,
-    "price_text": "$90 + booking fee (2025 price, TBC)",
-    "time": "From 7:00pm (2025)",
+    "price_from": 95,
+    "price_text": "$95 + booking fee (2026)",
+    "time": "From 7:00pm",
     "includes": [
-      "Three-hour bottomless drinks, 7:30–10:30pm",
-      "2000s and 2010s DJ set",
-      "Downstairs bar and beer garden"
+      "Three-hour bottomless drinks package",
+      "2000s party with DJ Lady Angie",
+      "Y2K dress-up encouraged"
     ],
     "fireworks": "River views",
     "age": "18+",
-    "url": "https://www.leftbank.com.au/mevents/new-years-eve/",
+    "url": "https://www.leftbank.com.au/mevents/new-years-eve-2026/",
     "featured": false,
     "blurb": "A riverside pub party in East Fremantle with a bottomless package and throwback hits."
   },
   {
     "slug": "bathers-beach-house-nye",
-    "name": "Bathers Beach House NYE",
+    "name": "NYE Fiesta by the Sea at Bathers Beach House",
     "venue": "Bathers Beach House, 47 Mews Rd",
     "suburb": "Fremantle",
     "area": "Fremantle",
@@ -741,19 +757,21 @@
       "party",
       "beach"
     ],
-    "price_from": 165,
-    "price_text": "Upstairs package from $165; downstairs free entry (2025, TBC)",
-    "time": "4:00pm – 1:00am",
+    "price_from": 180,
+    "price_text": "$180 + booking fee (2026)",
+    "time": "7:00pm – 1:00am",
     "includes": [
-      "Upstairs: five-hour food and drinks package",
-      "Downstairs: free entry",
-      "Right on Bathers Beach"
+      "Five-hour inclusive drinks package",
+      "Canapés, substantial bites, dessert and late-night snack",
+      "DJ Stone Unknown and Luke Minness on sax",
+      "Photobooth and roaming photographer",
+      "Ocean views upstairs"
     ],
     "fireworks": "Beachfront; no official display",
     "age": "18+",
-    "url": "https://www.bathersbeachhouse.com.au/new-years-eve/",
+    "url": "https://www.bathersbeachhouse.com/events/nye-fiesta-by-the-sea",
     "featured": false,
-    "blurb": "Fremantle's beachfront party, with a ticketed all-inclusive upstairs and free entry downstairs."
+    "blurb": "An upstairs fiesta on Bathers Beach with five hours of drinks, food all night and sax at midnight."
   },
   {
     "slug": "hotel-rottnest-nye",
@@ -765,17 +783,18 @@
       "party",
       "beach"
     ],
-    "price_from": 129,
-    "price_text": "From $129 (2025 price, TBC)",
-    "time": "6:30pm – 12:30am (2025)",
+    "price_from": 69,
+    "price_text": "First release $69 + bf; second $79 + bf; VIP $290 (2026)",
+    "time": "Evening to after midnight; VIP 6:30pm – 12:00am",
     "includes": [
-      "DJ sets and a live band (2025: Feel Estate)",
-      "Beachfront lawn on Thomson Bay",
-      "Close to the island's family fireworks"
+      "Multiple DJs; headliner to be announced",
+      "New VIP experience: private bar, canapés and Seadeck area with fireworks views",
+      "Beachfront on Thomson Bay",
+      "Ferries not included"
     ],
     "fireworks": "Thomson Bay early fireworks",
     "age": "18+",
-    "url": "https://www.hotelrottnest.com.au/",
+    "url": "https://www.hotelrottnest.com.au/event/new-years-eve-2026-pre-sale/",
     "featured": false,
     "blurb": "The island pub party on Thomson Bay. Book your ferry or accommodation first, as both sell out."
   },
@@ -795,13 +814,14 @@
     "price_text": "Free event; ferry ticket needed",
     "time": "4:00pm – 8:30pm (2026)",
     "includes": [
-      "Afternoon entertainment for families",
-      "Live music, roving acts and activities (2025 program)",
-      "Early-evening fireworks over Thomson Bay (8pm in 2025)"
+      "Family entertainment from 4pm with roving performers and activities",
+      "Music from DJ KP",
+      "Fireworks over Thomson Bay at 8pm",
+      "Alcohol not permitted in public spaces"
     ],
     "fireworks": "Thomson Bay, about 8pm",
     "age": "All ages",
-    "url": "https://www.sealink.com.au/rottnest-island/events/nye/",
+    "url": "https://www.rottnestisland.com/see-do/whats-on/2026/12/31/rottnest-events/nye-family-fireworks-2026",
     "featured": false,
     "blurb": "A free family afternoon on the island that ends with fireworks over Thomson Bay. The fireworks are free, but you still need a ferry ticket, and ferries fill up fast."
   },
@@ -970,13 +990,12 @@
       "family"
     ],
     "price_from": null,
-    "price_text": "General admission; free for members (2025 format)",
-    "time": "3:30pm – 7:30pm (2025)",
+    "price_text": "Included with general admission; free for members (2026)",
+    "time": "9:00am – 7:30pm; entertainment from 3:30pm",
     "includes": [
-      "Extended zoo opening hours",
-      "Live family entertainment on the Main Lawn",
-      "Kids' countdown at 7:30pm",
-      "Picnic or buy food at the café"
+      "Animals stay up until 7:30pm (some exhibits close early)",
+      "Live music from Remi Mura on the Main Lawn",
+      "Family countdown at 7:30pm"
     ],
     "fireworks": "No fireworks",
     "age": "All ages",
@@ -1007,8 +1026,327 @@
     ],
     "fireworks": "No view",
     "age": "All ages",
-    "url": "https://www.vines.com.au/news/2025/september/aussie-bbq-nye-family-party",
+    "url": "https://www.vines.com.au/nye/",
     "featured": false,
     "blurb": "A relaxed Swan Valley family dinner with mini golf and an 8:30pm kids' countdown. NYE 2026 pricing is published."
+  },
+  {
+    "slug": "songbird-ritz-carlton-garden-in-the-sky-nye",
+    "name": "Songbird NYE: A Garden in the Sky",
+    "venue": "Songbird, The Ritz-Carlton Perth, 1 Barrack St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "rooftop",
+      "party",
+      "dining",
+      "river"
+    ],
+    "price_from": 220,
+    "price_text": "$220pp; $260 or $295 with cocktails/Moët; $515 with Dom Pérignon",
+    "time": "7:00pm – 2:00am",
+    "includes": [
+      "Welcome Tanqueray botanical cocktail",
+      "Garden in the Sky dining: chilled WA seafood, sky barbecue, canapés and desserts",
+      "Live music",
+      "Views of the 8:30pm and midnight Elizabeth Quay fireworks"
+    ],
+    "fireworks": "Both 8:30pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/songbirdbarandlounge/minuty-at-midnight-a-songbird-new-year-s-eve-5931207426539520",
+    "featured": false,
+    "blurb": "The Ritz-Carlton's rooftop bar becomes a garden in the sky, with seafood, live music and both Elizabeth Quay fireworks shows."
+  },
+  {
+    "slug": "tucci-applecross-nye",
+    "name": "New Year's Eve at Tucci",
+    "venue": "Tucci, 58 Duncraig Rd",
+    "suburb": "Applecross",
+    "area": "South of the River",
+    "categories": [
+      "dining",
+      "family",
+      "river"
+    ],
+    "price_from": 160,
+    "price_text": "Adults $160; under 12 $90 (2026)",
+    "time": "From 6:00pm",
+    "includes": [
+      "Shared entrées, choice of main and dessert",
+      "Live DJ",
+      "Add-ons: oysters, lobster salad, premium wine",
+      "Kids' and vegan menus"
+    ],
+    "fireworks": "No official display",
+    "age": "All ages",
+    "url": "https://www.frasersrestaurant.com.au/new-years-eve-2026-at-tucci/",
+    "featured": false,
+    "blurb": "A Mediterranean NYE dinner by the Swan River in Applecross from the Fraser's group, with a DJ and kids' pricing."
+  },
+  {
+    "slug": "the-stables-bar-y2k-nye",
+    "name": "The Stables Bar NYE Y2K Bash",
+    "venue": "The Stables Bar, 888 Hay St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 80,
+    "price_text": "$80 (non-alc), $125 or $160pp (2026)",
+    "time": "7:30pm – 10:30pm packages (doors 7:00pm)",
+    "includes": [
+      "Three-course share-style menu",
+      "Three hours of free-flowing drinks (Veuve Clicquot on top package)",
+      "Early-2000s throwback music and live entertainment"
+    ],
+    "fireworks": "No view",
+    "age": "18+",
+    "url": "https://www.thestablesbar.com.au/nye",
+    "featured": false,
+    "blurb": "A Y2K throwback party in the CBD with a share menu and three hours of bottomless drinks."
+  },
+  {
+    "slug": "besk-west-leederville-nye",
+    "name": "Besk NYE",
+    "venue": "Besk, 264-270 Railway Parade",
+    "suburb": "West Leederville",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 60,
+    "price_text": "General entry + drink $60 (final release); Feed Me $125 (5:30pm) or $135 (8:30pm) incl. entry (2026)",
+    "time": "From 5:00pm",
+    "includes": [
+      "Drink on arrival",
+      "DJs Pariah Carey and Malibu Mal",
+      "House cocktails and Champagne",
+      "Optional Feed Me menu by head chef Tom Harper"
+    ],
+    "fireworks": "No view",
+    "age": "18+",
+    "url": "https://www.besk.com.au/whats-on",
+    "featured": false,
+    "blurb": "A wine-bar party in West Leederville with DJs, Champagne and an optional chef's Feed Me dinner."
+  },
+  {
+    "slug": "tigerfish-cottesloe-nye",
+    "name": "A Tigerfish New Year's Eve",
+    "venue": "Tigerfish, Cottesloe Beach Hotel, 104 Marine Pde",
+    "suburb": "Cottesloe",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "dining",
+      "party",
+      "beach"
+    ],
+    "price_from": 50,
+    "price_text": "Party only $50; dinner $125pp with free party entry (2026)",
+    "time": "5:00pm – 1:00am (dinner 5–9pm, party 9pm–1am)",
+    "includes": [
+      "Eight-dish dinner feast",
+      "Live sax from 9:30pm in the front bar",
+      "Midnight countdown"
+    ],
+    "fireworks": "No official display",
+    "age": "Check with venue",
+    "url": "https://cottesloebeachhotel.com.au/event/a-tigerfish-new-years-eve/",
+    "featured": false,
+    "blurb": "An eight-dish dinner at the Cottesloe Beach Hotel followed by a front-bar party with live sax."
+  },
+  {
+    "slug": "the-royal-hotel-perth-nye",
+    "name": "New Year's Eve at The Royal Hotel",
+    "venue": "The Royal Hotel, 531 Wellington St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; karaoke rooms $100 per hour (2026)",
+    "time": "Evening until after midnight; dinner bookings until 9pm",
+    "includes": [
+      "DJs all night",
+      "Balcony views over the city",
+      "Karaoke sessions 6–11pm with a bottle of Prosecco",
+      "À la carte until 10pm, snacks 10pm–midnight"
+    ],
+    "fireworks": "No guaranteed view",
+    "age": "Check with venue",
+    "url": "https://theroyalhotelperth.com.au/nye",
+    "featured": false,
+    "blurb": "A free-entry CBD pub party with DJs, balcony views and karaoke rooms."
+  },
+  {
+    "slug": "the-standard-northbridge-nye",
+    "name": "NYE at The Standard",
+    "venue": "The Standard, 28 Roe St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "dining",
+      "party",
+      "rooftop"
+    ],
+    "price_from": 80,
+    "price_text": "À la carte or $80pp Feed Me menu (2026)",
+    "time": "From 4:00pm",
+    "includes": [
+      "Wine garden, deck and rooftop",
+      "NYE Feed Me menu",
+      "Taittinger pre-order $99"
+    ],
+    "fireworks": "No guaranteed view",
+    "age": "Check with venue",
+    "url": "https://www.thestandardperth.com.au/nye",
+    "featured": false,
+    "blurb": "Three levels of Northbridge bar from the wine garden to the rooftop, with a special Feed Me menu."
+  },
+  {
+    "slug": "ciao-dandy-karrinyup-nye",
+    "name": "NYE at Ciao Dandy",
+    "venue": "Ciao Dandy, West Deck, Karrinyup Shopping Centre",
+    "suburb": "Karrinyup",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 70,
+    "price_text": "À la carte or $70pp Buon Anno! Feed Me menu (2026)",
+    "time": "From 5:30pm",
+    "includes": [
+      "Italian-inspired NYE Feed Me menu",
+      "Dessert add-on $11",
+      "Taittinger pre-order $99"
+    ],
+    "fireworks": "No view",
+    "age": "Check with venue",
+    "url": "https://ciaodandy.com.au/new-years-eve",
+    "featured": false,
+    "blurb": "An Italian feast above Karrinyup's West Deck for a relaxed suburban NYE dinner."
+  },
+  {
+    "slug": "kidchella-victoria-park-hotel-nye",
+    "name": "Kidchella NYE at the Victoria Park Hotel",
+    "venue": "Victoria Park Hotel, 605 Albany Hwy",
+    "suburb": "Victoria Park",
+    "area": "South of the River",
+    "categories": [
+      "family",
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; à la carte dining (2026)",
+    "time": "Open 11:00am – 1:00am; kids' countdown 9:00pm",
+    "includes": [
+      "Face painting, glow hoops and a glitter bar",
+      "Mini music festival with dance games",
+      "9pm kids' countdown with bubbles and confetti",
+      "Full à la carte menu"
+    ],
+    "fireworks": "No fireworks",
+    "age": "All ages",
+    "url": "https://victoriaparkhotel.com.au/events/kids-new-years-eve/",
+    "featured": false,
+    "blurb": "A festival-themed family NYE at the pub with activities for kids and a 9pm countdown."
+  },
+  {
+    "slug": "bassendean-hotel-nye",
+    "name": "New Year's Eve at The Bassendean Hotel",
+    "venue": "The Bassendean Hotel, 25 Old Perth Rd",
+    "suburb": "Bassendean",
+    "area": "Swan Valley",
+    "categories": [
+      "family",
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; Balcony VIP $160pp (2026)",
+    "time": "Evening; VIP from 7:00pm; kids' countdown 9pm",
+    "includes": [
+      "Family zone with kids' disco and 9pm countdown",
+      "Live band and midnight balloon drop in the Sports Garden",
+      "Balcony VIP: three-hour bottomless food and drinks, DJ"
+    ],
+    "fireworks": "Cold fireworks at midnight",
+    "age": "All ages (VIP 18+)",
+    "url": "https://thebassendeanhotel.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A historic pub with a family zone, a band-and-balloons party and a VIP balcony."
+  },
+  {
+    "slug": "clancys-fremantle-nye-family-fiesta",
+    "name": "Clancy's Fremantle NYE Family Fiesta",
+    "venue": "Clancy's Fish Pub, 51 Cantonment St",
+    "suburb": "Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry (2026)",
+    "time": "From 4:00pm; family countdown 8:00pm",
+    "includes": [
+      "Inflatable obstacle course",
+      "Farm animals and face painting",
+      "DJ and Gage Roads tap bar in Princess May Park",
+      "Early 8pm family countdown"
+    ],
+    "fireworks": "No fireworks",
+    "age": "All ages",
+    "url": "https://www.clancysfishpub.com.au/whats-on/kd78hre402b8vt3tyn5405kk5d8jtk54",
+    "featured": false,
+    "blurb": "Freo's free early family party with farm animals, an obstacle course and an 8pm countdown."
+  },
+  {
+    "slug": "icf-nye-elderbrook-ice-cream-factory",
+    "name": "ICF NYE ft. Elderbrook",
+    "venue": "Ice Cream Factory, Northbridge",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 79.9,
+    "price_text": "From $79.90 (2026)",
+    "time": "5:00pm – 1:00am",
+    "includes": [
+      "Elderbrook (DJ set)",
+      "Pretty Girl (DJ set) and RONA.",
+      "Bars and social spaces open all night"
+    ],
+    "fireworks": "No official display",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/icf-nye-ft-elderbrook-pretty-girl-rona-tickets-1998854277953",
+    "featured": false,
+    "blurb": "An outdoor Northbridge party headlined by Elderbrook."
+  },
+  {
+    "slug": "karla-stories-nye",
+    "name": "New Year's Eve at KARLA",
+    "venue": "KARLA, Stories, Yagan Square",
+    "suburb": "Perth CBD",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 99,
+    "price_text": "NYE Premium Feed Me $99pp (2026)",
+    "time": "Sittings from 5:30pm",
+    "includes": [
+      "Premium Feed Me menu of KARLA's 2026 favourites",
+      "Fire-led cooking",
+      "Steps from the LEVELS NYE party"
+    ],
+    "fireworks": "No guaranteed view",
+    "age": "Check with venue",
+    "url": "https://www.stories.au/whatson/",
+    "featured": false,
+    "blurb": "A fire-cooked Asian feed-me dinner at award-winning KARLA before the LEVELS party."
   }
 ]
