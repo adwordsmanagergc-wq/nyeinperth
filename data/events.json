@@ -1348,5 +1348,1219 @@
     "url": "https://www.stories.au/whatson/",
     "featured": false,
     "blurb": "A fire-cooked Asian feed-me dinner at award-winning KARLA before the LEVELS party."
+  },
+  {
+    "slug": "hq-bar-kitchen-rooftop-nye",
+    "name": "New Year's Eve Rooftop Celebration at HQ Bar + Kitchen",
+    "venue": "HQ Bar + Kitchen, Level 10, Quay Perth, 18 The Esplanade",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 225,
+    "price_text": "Early bird $225pp, standard $250pp, VIP table for 4 $1,200 (plus booking fees)",
+    "time": "7:00pm – 12:30am",
+    "includes": [
+      "Canapés",
+      "Free-flow beverage package",
+      "DJ",
+      "Photo booth"
+    ],
+    "fireworks": "Rooftop views over Elizabeth Quay",
+    "age": "18+ (check ticket page)",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-rooftop-celebration-at-hq-bar-kitchen-tickets-2003868965017",
+    "featured": false,
+    "blurb": "A standing rooftop party on level 10 of Quay Perth with canapés, free-flow drinks and a DJ."
+  },
+  {
+    "slug": "aurora-rooftop-midnight-at-the-manor-nye",
+    "name": "NYE 2026 // Midnight at the Manor",
+    "venue": "Aurora Rooftop Bar, 33 Milligan St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (from about $180)",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Moët & Chandon Imperial Brut welcome drink",
+      "Three-hour bottomless drinks package",
+      "Three hours of canapés",
+      "Guest DJ"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nye-2027-midnight-at-the-manor-tickets-2003120656807",
+    "featured": false,
+    "blurb": "An old-world manor themed rooftop party with a bottomless drinks package and canapés."
+  },
+  {
+    "slug": "miss-mi-nye-set-menu",
+    "name": "New Year's Eve at Miss Mi",
+    "venue": "Miss Mi, 388 Murray St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 110,
+    "price_text": "$110pp three-course share-style set menu; à la carte also available",
+    "time": "Dinner service (check booking)",
+    "includes": [
+      "Three-course share-style Asian set menu",
+      "Glass of sparkling with set menu bookings",
+      "À la carte menu available"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://missmiperth.com.au/whatson/new-years-eve-in-perth-cbd/",
+    "featured": false,
+    "blurb": "A share-style three-course Asian set menu with a glass of sparkling in the Perth CBD."
+  },
+  {
+    "slug": "meat-and-wine-co-perth-cbd-nye",
+    "name": "New Year's Eve at The Meat & Wine Co Perth CBD",
+    "venue": "The Meat & Wine Co, Palace Hotel, St Georges Terrace",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Four-course set menu; price on booking",
+    "time": "Evening (check booking)",
+    "includes": [
+      "Four-course set menu",
+      "Glass of sparkling on arrival",
+      "Optional beverage package"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://themeatandwineco.com/venue-hire/perth/new-years-eve/",
+    "featured": false,
+    "blurb": "A four-course NYE set menu in the heritage Palace Hotel building on St Georges Terrace."
+  },
+  {
+    "slug": "drunk-elephant-bollywood-nye",
+    "name": "Bollywood NYE Party 2027",
+    "venue": "Drunk Elephant Bar, Bistro & Shisha, 138 Barrack St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (from about $17)",
+    "time": "10:00pm – late",
+    "includes": [
+      "DJ Karma",
+      "Bollywood dance floor"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/bollywood-nye-party-2027-tickets-2003251463052",
+    "featured": false,
+    "blurb": "A late Bollywood dance party with DJ Karma on Barrack Street."
+  },
+  {
+    "slug": "countdown-crawl-perth-nye",
+    "name": "The Countdown Crawl NYE Bar Crawl",
+    "venue": "Starts at Planet Royale, 12 Lake St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tiered tickets on Eventbrite (from about $28)",
+    "time": "7:00pm – 2:00am (wristband pickup 7–10pm)",
+    "includes": [
+      "One wristband for Planet Royale, Belgian Beer Cafe and Johnny Fox's",
+      "No cover charges at crawl venues",
+      "Live DJs",
+      "Group countdown at Johnny Fox's from 11pm"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.ca/e/perth-new-years-eve-party-2027-1-nye-bar-crawl-the-countdown-crawl-tickets-2004690933547",
+    "featured": false,
+    "blurb": "A hosted bar crawl that ends with a group countdown at Johnny Fox's."
+  },
+  {
+    "slug": "neon-palms-bottomless-nye",
+    "name": "Neon Palms Bottomless NYE Party",
+    "venue": "Neon Palms, 245 William St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 69,
+    "price_text": "First release $69pp, then $79 and $89 (plus booking fee)",
+    "time": "Doors 8:45pm; bottomless 9–11pm; open until 1am",
+    "includes": [
+      "Two hours of bottomless cocktails, house beer and wine",
+      "Two rounds of Mexican food",
+      "Glass of sparkling on arrival",
+      "DJ 9:30pm – 12:30am"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-bottomless-nye-party-tickets-2004941317452",
+    "featured": false,
+    "blurb": "Two hours of bottomless cocktails and Mexican food, then a DJ until 1am."
+  },
+  {
+    "slug": "neon-palms-bottomless-pre-party-nye",
+    "name": "Neon Palms NYE Bottomless Pre-Party",
+    "venue": "Neon Palms, 245 William St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 59,
+    "price_text": "First release $59pp, then $69 and $79 (plus booking fee)",
+    "time": "Doors 5:45pm; package 6–8pm",
+    "includes": [
+      "Two hours of bottomless cocktails",
+      "Two rounds of Mexican food",
+      "Glass of sparkling on arrival",
+      "Does not include entry to the later NYE party"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-bottomless-pre-party-tickets-2004943186041",
+    "featured": false,
+    "blurb": "An early two-hour bottomless session that finishes at 8pm."
+  },
+  {
+    "slug": "aberdeen-hotel-bollywood-punjabi-nye",
+    "name": "NYE Perth 2027: 2 Rooms, 1 Night (Bollywood x Punjabi)",
+    "venue": "The Aberdeen Hotel, 90 Aberdeen St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (from about $30)",
+    "time": "9:00pm – 2:00am",
+    "includes": [
+      "Bollywood room with DJ Vanzy and DJ Ledger",
+      "Punjabi room with DJ Simran",
+      "CO2 jets and confetti",
+      "Celebration shots"
+    ],
+    "fireworks": "Balcony views of the city fireworks (per listing)",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nye-perth-2027-2-rooms-1-night-bollywood-x-punjabi-tickets-2005526252007",
+    "featured": false,
+    "blurb": "Two rooms of Bollywood and Punjabi DJs at The Aberdeen Hotel."
+  },
+  {
+    "slug": "nyemo-heaven-hell-badlands-nye",
+    "name": "NYEMO Heaven & Hell 2027",
+    "venue": "Badlands Bar, 3 Aberdeen St",
+    "suburb": "Perth",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (from about $10)",
+    "time": "8:00pm – 2:00am",
+    "includes": [
+      "Emo night DJs",
+      "Giveaways",
+      "Dress-up competition",
+      "Midnight countdown",
+      "Themed drinks"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nyemo-heaven-hell-2027-new-years-eve-nye-emo-night-perth-tickets-1998466052761",
+    "featured": false,
+    "blurb": "An emo night with a heaven-or-hell dress-up theme at Badlands."
+  },
+  {
+    "slug": "doubletree-northbridge-countdown-nye",
+    "name": "The Countdown NYE Celebration",
+    "venue": "Pool Terrace, DoubleTree by Hilton Perth Northbridge, 100 James St",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (about $176 incl. fees)",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Glass of Pommery Brut Royal NV on arrival",
+      "Four hours of free-flowing drinks (7–11pm)",
+      "Premium canapés",
+      "Cash bar from 11pm"
+    ],
+    "fireworks": "Fireworks mentioned in listing; view not specified",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/the-countdown-nye-celebration-tickets-1996965773385",
+    "featured": false,
+    "blurb": "A poolside party with free-flowing drinks and canapés on the hotel's Pool Terrace."
+  },
+  {
+    "slug": "brass-monkey-devil-wears-brass-nye",
+    "name": "The Devil Wears Brass NYE",
+    "venue": "The Brass Monkey Hotel, cnr James & William Sts",
+    "suburb": "Northbridge",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 15,
+    "price_text": "$15 entry including a runway accessories bag",
+    "time": "From 6:00pm; open until 2am",
+    "includes": [
+      "Paparazzi photo wall and fashion runway",
+      "2000s party anthems",
+      "Prizes for best dressed",
+      "Drink specials"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254102",
+    "featured": false,
+    "blurb": "A fashion-themed 2000s party at The Brass Monkey with a $15 entry."
+  },
+  {
+    "slug": "queens-tavern-italian-nye",
+    "name": "NYE at The Queens: A Big Italian Night Out",
+    "venue": "Queens Tavern, 520 Beaufort St",
+    "suburb": "Highgate",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry to main party; dinner $100pp, pizza party $90pp (plus booking fee)",
+    "time": "DJs from 5pm; dinner 6–8pm; pizza party 8–10pm",
+    "includes": [
+      "Free-entry main party with DJs",
+      "La Regina's three-course Italian dinner with two hours of drinks",
+      "Pizza Party in The Loft with bottomless pizza and two hours of drinks",
+      "Glitter drop at midnight"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254319",
+    "featured": false,
+    "blurb": "Free-entry DJ party on Beaufort Street with optional Italian dinner or pizza packages."
+  },
+  {
+    "slug": "le-vivant-soiree-nye",
+    "name": "The Soiree: New Years Eve '26-'27",
+    "venue": "Le Vivant, 489 Beaufort St",
+    "suburb": "Highgate",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 90,
+    "price_text": "$90 general admission; baby goat shoulder pre-order $132.60",
+    "time": "From 6:00pm",
+    "includes": [
+      "Drink on arrival",
+      "Cocktail-style canapés from 6pm",
+      "Escargogo gypsy jazz",
+      "DJ GT vinyl set"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=255105",
+    "featured": false,
+    "blurb": "A wine bar soirée with canapés, gypsy jazz and a vinyl DJ across the whole venue."
+  },
+  {
+    "slug": "rosemount-you-cant-prompt-this-nye",
+    "name": "You Can't Prompt This! NYE 2026",
+    "venue": "Rosemount Hotel, 459 Fitzgerald St",
+    "suburb": "North Perth",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 29,
+    "price_text": "$29 + booking fee ($34.20)",
+    "time": "Doors 6:00pm",
+    "includes": [
+      "12 local live acts across two stages",
+      "Backyard DJs",
+      "Drink specials 6–7pm",
+      "Live screen printing"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://rosemounthotelfb.oztix.com.au/Default.aspx?Event=250120",
+    "featured": false,
+    "blurb": "A full Rosemount takeover with 12 local bands across the Main Room and Backyard."
+  },
+  {
+    "slug": "hyde-park-hotel-bottomless-nye",
+    "name": "NYE Bottomless Packages at The Hydey",
+    "venue": "Hyde Park Hotel, 331 Bulwer St",
+    "suburb": "North Perth",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Packages about $42–$88 incl. fees (full package $85 + booking fee)",
+    "time": "From 8:00pm",
+    "includes": [
+      "Two hours of bottomless selected drinks",
+      "Oyster bar and roaming canapés",
+      "End of year quiz and garden party"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254800",
+    "featured": false,
+    "blurb": "Bottomless drinks and an oyster bar for the garden party at the Hyde Park Hotel."
+  },
+  {
+    "slug": "loton-park-tennis-whites-nye",
+    "name": "Tennis Whites Party NYE",
+    "venue": "Loton Park Tennis Club, Bulwer St",
+    "suburb": "Perth",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (about $17 incl. fees)",
+    "time": "7:30pm – 12:30am",
+    "includes": [
+      "Dress code: tennis whites",
+      "Open-air deck",
+      "Fully stocked bar"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/tennis-whites-party-nye-tickets-2004802986701",
+    "featured": false,
+    "blurb": "A tennis-whites dress-up party on the club's open-air deck."
+  },
+  {
+    "slug": "lyrics-underground-some-like-it-yacht-early-nye",
+    "name": "Some Like It Yacht \"Below Deck\" Early NYE Party",
+    "venue": "Lyric's Underground, Downstairs, 22 Lyric Lane",
+    "suburb": "Maylands",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "$61.20 standing (GA3)",
+    "time": "Doors 6:00pm; band 6:45pm; countdown about 8:45pm",
+    "includes": [
+      "Yacht rock band Some Like It Yacht",
+      "Early countdown"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=252646",
+    "featured": false,
+    "blurb": "An early yacht rock show with a countdown around 8:45pm."
+  },
+  {
+    "slug": "lyrics-underground-some-like-it-yacht-late-nye",
+    "name": "Some Like It Yacht \"Below Deck\" Late NYE Party",
+    "venue": "Lyric's Underground, Downstairs, 22 Lyric Lane",
+    "suburb": "Maylands",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "$61.20 standing (GA3)",
+    "time": "From 9:30pm",
+    "includes": [
+      "Yacht rock band Some Like It Yacht",
+      "Midnight countdown"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=252666",
+    "featured": false,
+    "blurb": "A late yacht rock show that plays through to the midnight countdown."
+  },
+  {
+    "slug": "vicky-browns-leederville-nye",
+    "name": "New Year's Eve at Vicky Browns",
+    "venue": "Vicky Browns Bar, 11/663 Newcastle St",
+    "suburb": "Leederville",
+    "area": "Northbridge & Inner North",
+    "categories": [
+      "party"
+    ],
+    "price_from": 59,
+    "price_text": "$59pp including canapés",
+    "time": "6:00pm – 12:30am",
+    "includes": [
+      "Live music from Get Groove Band",
+      "Canapés"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/vicky-browns-new-years-eve-tickets-2004414786584",
+    "featured": false,
+    "blurb": "A cocktail bar party with canapés and the Get Groove Band."
+  },
+  {
+    "slug": "lums-wine-bar-subiaco-nye",
+    "name": "New Year's Eve at Lums",
+    "venue": "Lums Wine Bar, 433 Hay St",
+    "suburb": "Subiaco",
+    "area": "Kings Park & West Perth",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 85,
+    "price_text": "$85pp",
+    "time": "Two sittings: 5–7pm or 7:30–9:30pm",
+    "includes": [
+      "Two hours of bottomless pintxos and gildas",
+      "Spritz on arrival",
+      "No à la carte menu on the night"
+    ],
+    "fireworks": "No view",
+    "age": "Check with venue",
+    "url": "https://www.lumswinebar.com.au/new-years-eve",
+    "featured": false,
+    "blurb": "Two hours of bottomless pintxos and gildas as an early start to the night."
+  },
+  {
+    "slug": "city-cellar-subiaco-capodanno-nye",
+    "name": "Capodanno New Year's Eve at City Cellar",
+    "venue": "City Cellar, 169-171 Rokeby Rd",
+    "suburb": "Subiaco",
+    "area": "Kings Park & West Perth",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 200,
+    "price_text": "First sitting $200pp; second sitting $250pp",
+    "time": "6:00–8:00pm or 8:30pm – late",
+    "includes": [
+      "Four-course Italian feast",
+      "DJ from the first course",
+      "Second sitting: midnight sparkling toast, cotechino and lentils, pandoro",
+      "Snack menu walk-ins 4–6pm"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/explore/cherubinocitycellar/reservations/create/search/?date=2026-12-31",
+    "featured": false,
+    "blurb": "Cherubino's City Cellar runs its first NYE with a four-course Italian menu and a DJ."
+  },
+  {
+    "slug": "afro-y-latino-subiaco-nye",
+    "name": "AFRO Y LATINO New Year's Eve 2026",
+    "venue": "Subiaco Bar & Bistro, 10/531 Hay St",
+    "suburb": "Subiaco",
+    "area": "Kings Park & West Perth",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 35,
+    "price_text": "General admission from $35; dinner add-on $49 (2 courses) or $79 (3 courses)",
+    "time": "Dinner 7pm; music 8pm; dance floor 9pm – 1am",
+    "includes": [
+      "$10 drink voucher",
+      "Glass of bubbly at midnight",
+      "Salsa, bachata and kizomba DJ"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/afro-y-latino-new-year-s-eve-2026",
+    "featured": false,
+    "blurb": "A salsa, bachata and kizomba dance party with an optional set-menu dinner."
+  },
+  {
+    "slug": "claisebrook-bar-nye",
+    "name": "New Year's Eve Party at The Claisebrook Bar",
+    "venue": "The Claisebrook Bar, 2/22 Eastbrook Tce",
+    "suburb": "East Perth",
+    "area": "East Perth & Burswood",
+    "categories": [
+      "party",
+      "river"
+    ],
+    "price_from": 20,
+    "price_text": "$20 including entry and a NYE cocktail",
+    "time": "7:00pm – 12:30am",
+    "includes": [
+      "Entry",
+      "New Year's Eve cocktail on arrival"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/new-year-s-eve-party-at-the-claisebrook-bar",
+    "featured": false,
+    "blurb": "A waterfront pub party on Claisebrook Cove with a cocktail included in the $20 ticket."
+  },
+  {
+    "slug": "belgian-beer-cafe-black-white-nye",
+    "name": "Black and White NYE 26 Dinner",
+    "venue": "Belgian Beer Cafe, cnr King & Murray Sts",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 80,
+    "price_text": "$80pp all-inclusive (plus fees)",
+    "time": "From 7:00pm",
+    "includes": [
+      "Set menu: meat or fish main plus dessert",
+      "Free-flowing drinks 7–9pm",
+      "Black and white dress theme",
+      "Prizes"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254587",
+    "featured": false,
+    "blurb": "A black-and-white themed set dinner with two hours of free-flowing drinks."
+  },
+  {
+    "slug": "the-globe-perth-nye",
+    "name": "New Year's Eve at The Globe",
+    "venue": "The Globe, 495-497 Wellington St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; table bookings available",
+    "time": "Live band from 8:00pm",
+    "includes": [
+      "Live band from 8pm",
+      "Midnight countdown on the big screens",
+      "Cocktail specials",
+      "Full kitchen open"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://theglobeperth.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A CBD pub night with a live band and the countdown on the big screens."
+  },
+  {
+    "slug": "durty-nellys-nye",
+    "name": "New Year's Eve at Durty Nelly's",
+    "venue": "Durty Nelly's, Shafto Lane, 397 Murray St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry",
+    "time": "Live music 9:00pm – 1:00am; open until 2am",
+    "includes": [
+      "Live music",
+      "Dinner bookings available"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://durtynellys.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "An Irish pub session with free entry and live music into 2027."
+  },
+  {
+    "slug": "comedy-lounge-nye-comedy-showcase",
+    "name": "New Years Eve Comedy Showcase",
+    "venue": "Comedy Lounge, Upstairs, 413 Murray St",
+    "suburb": "Perth CBD",
+    "area": "Perth CBD & Elizabeth Quay",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "See ticket page",
+    "time": "From 8:00pm",
+    "includes": [
+      "Welcome drink on arrival",
+      "Two-hour headliners comedy show",
+      "Music and karaoke until late"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://comedylounge.com.au/shows/new-years-eve-comedy-gala",
+    "featured": false,
+    "blurb": "A two-hour stand-up showcase followed by music and karaoke until late."
+  },
+  {
+    "slug": "perth-social-society-byo-boat-party-nye",
+    "name": "Perth Social Society New Year's Eve Boat Party",
+    "venue": "Barrack Street Jetty (Jetty 1)",
+    "suburb": "Perth CBD",
+    "area": "On the Swan River",
+    "categories": [
+      "cruise",
+      "party",
+      "river"
+    ],
+    "price_from": 145,
+    "price_text": "From $145 (tickets on Eventbrite)",
+    "time": "Check-in 7:30pm; 8:30pm – 2:00am",
+    "includes": [
+      "BYO drinks",
+      "Games and music",
+      "Smart casual dress code"
+    ],
+    "fireworks": "On the river for the Swan River fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/perth-social-society-new-years-eve-boat-party-tickets-2003255199227",
+    "featured": false,
+    "blurb": "A BYO social boat party aimed at backpackers and working holiday makers."
+  },
+  {
+    "slug": "balmoral-hotel-rockstar-bottomless-nye",
+    "name": "New Years Eve Rockstar Bottomless",
+    "venue": "Balmoral Hotel, 901 Albany Hwy",
+    "suburb": "Victoria Park",
+    "area": "South of the River",
+    "categories": [
+      "party"
+    ],
+    "price_from": 65,
+    "price_text": "Mixtape $65pp, Rockstar $85pp, Superstar $105pp (plus booking fee)",
+    "time": "From 8:00pm; bottomless 8–10pm",
+    "includes": [
+      "Two hours of bottomless drinks",
+      "Superstar package: prosecco at midnight and share plates in The Babylon Room"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254552",
+    "featured": false,
+    "blurb": "Three bottomless drinks packages before a party into 2027 on Albany Highway."
+  },
+  {
+    "slug": "baillie-hill-sundown-on-2026-nye",
+    "name": "Sundown on 2026 at Baillie Hill",
+    "venue": "Baillie Hill (The Berwick and Milly's Acre), 15 Hill View Tce",
+    "suburb": "East Victoria Park",
+    "area": "South of the River",
+    "categories": [
+      "family",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Prices not listed; bookings via NowBookIt",
+    "time": "Early dining from 4:30pm; bar bookings from 6pm; kids countdown 9pm",
+    "includes": [
+      "Sundown Supper set menu at The Berwick",
+      "Kids Countdown at Milly's Acre with live entertainment and gelato",
+      "Bar and beer garden"
+    ],
+    "fireworks": "No fireworks mentioned",
+    "age": "All ages",
+    "url": "https://bailliehill.com.au/whats-on/sundown-on-2026",
+    "featured": false,
+    "blurb": "A pub precinct night with a set-menu supper and a 9pm kids countdown in the playground."
+  },
+  {
+    "slug": "the-lookout-reveillon-white-party-nye",
+    "name": "Réveillon NYE White Party",
+    "venue": "The Lookout, 148 The Esplanade",
+    "suburb": "Scarborough",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "party",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free with RSVP; private bungalows via venue",
+    "time": "5:00pm – 2:00am",
+    "includes": [
+      "Free samba class at sunset",
+      "Brazilian samba performances",
+      "UV glow party from 8:30pm",
+      "Latin and dance DJs",
+      "Midnight spark show and confetti"
+    ],
+    "fireworks": "Midnight spark show at the venue",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=255036",
+    "featured": false,
+    "blurb": "A Brazilian-style white party with samba at sunset and Latin DJs until 2am."
+  },
+  {
+    "slug": "indian-ocean-hotel-plug-and-play-nye",
+    "name": "New Year's Eve 2026 | Plug & Play",
+    "venue": "Indian Ocean Hotel, 27 Hastings St",
+    "suburb": "Scarborough",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "party",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry",
+    "time": "From 8:00pm",
+    "includes": [
+      "Eight local bands",
+      "Nowhere-to-wear-it outfit theme"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254894",
+    "featured": false,
+    "blurb": "The final free Plug and Play live music night of 2026, with eight local bands."
+  },
+  {
+    "slug": "galway-hooker-scarborough-nye",
+    "name": "New Year's Eve at The Galway Hooker",
+    "venue": "The Galway Hooker, Tenancy 3, 148 The Esplanade",
+    "suburb": "Scarborough",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "party",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry, walk-ins welcome",
+    "time": "Live music from 4:30pm; open until 2am",
+    "includes": [
+      "Foreign Sons from 4:30pm",
+      "Tommy & The Lads from 9pm"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://thegalwayhooker.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "An Irish pub session by the beach with free entry and two live acts."
+  },
+  {
+    "slug": "sandbar-scarborough-nye",
+    "name": "New Year's Eve at The Sandbar",
+    "venue": "The Sandbar, 1 Scarborough Beach Rd",
+    "suburb": "Scarborough",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "party",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry, no tickets or bookings",
+    "time": "Live music 8:30pm – 12:30am; open until 2am",
+    "includes": [
+      "Live music",
+      "$17 cocktail specials",
+      "$10 Coopers schooners"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.sandbar.com.au/new-years-eve-2026/",
+    "featured": false,
+    "blurb": "A free beachfront pub night with live music and drink specials until 2am."
+  },
+  {
+    "slug": "straits-restaurant-scarborough-nye-buffet",
+    "name": "New Year's Eve Buffet at Straits Restaurant",
+    "venue": "Straits Restaurant, Rendezvous Hotel Perth Scarborough, 148 The Esplanade",
+    "suburb": "Scarborough",
+    "area": "Western Suburbs & Coast",
+    "categories": [
+      "dining",
+      "beach"
+    ],
+    "price_from": 159,
+    "price_text": "$159pp",
+    "time": "6:00pm – 9:00pm",
+    "includes": [
+      "Around-the-world buffet with local seafood",
+      "Glass of house sparkling, wine or beer on arrival",
+      "Live soloist"
+    ],
+    "fireworks": "No fireworks mentioned; ocean views",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-buffet-tickets-2003645923895",
+    "featured": false,
+    "blurb": "A seafood buffet dinner with ocean views, followed by the Lobby Bar."
+  },
+  {
+    "slug": "gage-roads-portside-sundowner-nye",
+    "name": "NYE 2026 Portside Sundowner at Gage Roads",
+    "venue": "Gage Roads Freo, A Shed, Walyalup Waterfront",
+    "suburb": "Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "party"
+    ],
+    "price_from": 10,
+    "price_text": "$10 non-refundable booking fee per person, includes a drink on arrival",
+    "time": "DJs 5:00pm – 12:30am",
+    "includes": [
+      "Beer, bubbles or house wine on arrival",
+      "Resident DJ 5–9pm, Boston Switch 9pm – 12:30am",
+      "Late-night happy hour 10–11pm",
+      "Oyster and sparkling specials"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://gageroads.com.au/event/nye-2024-portside-sundowner/",
+    "featured": false,
+    "blurb": "A portside brewery party with sunset DJ sets and a drum and bass headliner."
+  },
+  {
+    "slug": "sail-and-anchor-back-to-the-80s-nye",
+    "name": "Back to the 80s New Years Eve at The Sail & Anchor",
+    "venue": "Sail and Anchor, 64 South Tce",
+    "suburb": "Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "$62.25 general admission",
+    "time": "Bottomless pre-party 6–8pm; live music 8:30pm – 12:30am",
+    "includes": [
+      "Two-course set menu",
+      "Free-flowing select tap beer and house wines (6–8pm)",
+      "Live music",
+      "80s theme"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=254035",
+    "featured": false,
+    "blurb": "An 80s bottomless pre-party with a set menu and live music on South Terrace."
+  },
+  {
+    "slug": "bennys-fremantle-nye",
+    "name": "New Years Eve 2026 at Benny's",
+    "venue": "Benny's Bar and Cafe, 10 South Tce",
+    "suburb": "Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (from about $22)",
+    "time": "7:00pm – 2:00am",
+    "includes": [
+      "DJs in the yard"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/new-years-eve-2026-at-bennys-tickets-2005269564247",
+    "featured": false,
+    "blurb": "A DJ party in Benny's open-air yard on South Terrace."
+  },
+  {
+    "slug": "ritual-port-beach-brewery-nye",
+    "name": "RITUAL NYE 2026",
+    "venue": "Port Beach Brewery, 44 Tydeman Rd",
+    "suburb": "North Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "party"
+    ],
+    "price_from": 39,
+    "price_text": "Third release $39; group tickets $34 each (min. 4); final release $59",
+    "time": "5:00pm – 2:00am (garden until 1am)",
+    "includes": [
+      "Underground electronic DJs",
+      "Funktion One sound system",
+      "Open-air garden",
+      "Food truck"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://tickets.oztix.com.au/outlet/event/1274e091-7c3d-41cf-b148-6ecd15e496ac",
+    "featured": false,
+    "blurb": "An open-air electronic music party from the last sunset of 2026 into 2027."
+  },
+  {
+    "slug": "201-below-substance-nye",
+    "name": "SUB/Stance032 NYE at 201 Below w/ Tech Dreams",
+    "venue": "201 Below, 201 Queen Victoria St",
+    "suburb": "North Fremantle",
+    "area": "Fremantle",
+    "categories": [
+      "party"
+    ],
+    "price_from": 50,
+    "price_text": "$50 + booking fee ($56.10)",
+    "time": "6:00pm – 2:00am",
+    "includes": [
+      "Tech Dreams, Jaise b2b Syrus, Sardi and local DJs",
+      "Jungle and drum and bass",
+      "Funktion One sound"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=251667",
+    "featured": false,
+    "blurb": "A jungle and drum and bass night with local selectors at 201 Below."
+  },
+  {
+    "slug": "hilton-park-bowlo-nye",
+    "name": "Ring in 2027 at the Bowlo with The Hiltones & Dr Fish",
+    "venue": "Hilton Park Bowling and Recreation Club, 64 Shepherd St",
+    "suburb": "Beaconsfield",
+    "area": "Fremantle",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets on Eventbrite (about $38 incl. fees)",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Live music from The Hiltones and Dr Fish"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/ring-in-2027-at-the-bowlo-with-the-hiltones-dr-fish-tickets-2004803324712",
+    "featured": false,
+    "blurb": "A bowling club night with two live bands."
+  },
+  {
+    "slug": "brighton-mandurah-rooftop-nye",
+    "name": "NYE on the Rooftop at The Brighton",
+    "venue": "The Brighton Hotel, Sunset Rooftop, 12 Mandurah Tce",
+    "suburb": "Mandurah",
+    "area": "Mandurah & Rockingham",
+    "categories": [
+      "party",
+      "rooftop",
+      "vantage"
+    ],
+    "price_from": 59,
+    "price_text": "$59",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Access to the upstairs Velour Lounge and deck",
+      "Welcome drink",
+      "Roaming canapés",
+      "DJ"
+    ],
+    "fireworks": "Views over Mandurah foreshore and the NYE fireworks",
+    "age": "18+",
+    "url": "https://perthisok.com/events/nye-on-the-brighton-rooftop/",
+    "featured": false,
+    "blurb": "A rooftop lounge party overlooking the Mandurah foreshore fireworks."
+  },
+  {
+    "slug": "the-peninsula-mandurah-nye",
+    "name": "New Year's Eve at The Peninsula",
+    "venue": "The Peninsula, 1 Marco Polo Dr",
+    "suburb": "Mandurah",
+    "area": "Mandurah & Rockingham",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Main Bar free entry; three-course set menu $120pp",
+    "time": "Set menu from 7:00pm",
+    "includes": [
+      "Three-course restaurant menu with bubbles on arrival",
+      "Main Bar live music and entertainment"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://thepenmandurah.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A waterfront pub with a set-menu dinner or free entry to the Main Bar party."
+  },
+  {
+    "slug": "peel-alehouse-nye-party",
+    "name": "NYE Party at Peel Alehouse",
+    "venue": "Peel Alehouse, 8 Guava Way",
+    "suburb": "Halls Head",
+    "area": "Mandurah & Rockingham",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": 90,
+    "price_text": "$90 food and drinks package",
+    "time": "From 6:00pm",
+    "includes": [
+      "Kids disco and glow stick party",
+      "Family countdown at 7pm and midnight countdown",
+      "CrowdDJ",
+      "$2 retro shots",
+      "Photobooth"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages",
+    "url": "https://heatseeker.oztix.com.au/Default.aspx?Event=253762",
+    "featured": false,
+    "blurb": "A neon party with a 7pm family countdown and a midnight countdown."
+  },
+  {
+    "slug": "latitude-32-rockingham-nye",
+    "name": "New Year's Eve at Latitude 32",
+    "venue": "Latitude 32, 7/8 The Boardwalk",
+    "suburb": "Rockingham",
+    "area": "Mandurah & Rockingham",
+    "categories": [
+      "dining",
+      "beach"
+    ],
+    "price_from": 110,
+    "price_text": "$110pp",
+    "time": "Dinner from 5:30pm; live music 6–9pm",
+    "includes": [
+      "Three-course set menu",
+      "Welcome drink on arrival",
+      "Live music",
+      "Black and gold theme"
+    ],
+    "fireworks": "Rockingham foreshore fireworks at 9pm",
+    "age": "Check with venue",
+    "url": "https://l32.net.au/",
+    "featured": false,
+    "blurb": "A three-course foreshore dinner timed for the 9pm Rockingham fireworks."
+  },
+  {
+    "slug": "rustico-tapas-rockingham-nye",
+    "name": "NYE Tapas y Vino at Rústico",
+    "venue": "Rústico Tapas & Wine Bar, 19/61 Rockingham Beach Rd",
+    "suburb": "Rockingham",
+    "area": "Mandurah & Rockingham",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 180,
+    "price_text": "$180pp including cocktail and matching drinks",
+    "time": "Sittings 4:30–7:30pm or 8–11pm",
+    "includes": [
+      "Five courses of tapas to share",
+      "Cocktail on arrival",
+      "Matched wine with each course",
+      "DJ"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://rusticotapasrockingham.com.au/whats-on/new-years-eve-rockingham",
+    "featured": false,
+    "blurb": "A five-course tapas degustation with matched wines on the Rockingham foreshore."
+  },
+  {
+    "slug": "mandoon-estate-family-nye",
+    "name": "Family New Year's Eve at Mandoon Estate",
+    "venue": "Mandoon Estate, 10 Harris Rd",
+    "suburb": "Caversham",
+    "area": "Swan Valley",
+    "categories": [
+      "family"
+    ],
+    "price_from": 50,
+    "price_text": "$50 adult, $25 child, infants free, family (2A/3C) $120 (plus booking fees)",
+    "time": "5:30pm – 9:30pm",
+    "includes": [
+      "The Murphy Brothers Band live",
+      "Glow party accessories bar",
+      "Giant bubbles and face painting",
+      "Kids countdown at 8pm",
+      "Food options and licensed bar"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages",
+    "url": "https://events.humanitix.com/new-years-eve-at-mandoon-estate-2026",
+    "featured": false,
+    "blurb": "A family concert on the lawn with The Murphy Brothers Band and an 8pm kids countdown."
+  },
+  {
+    "slug": "bailey-brewing-backyard-kids-nye",
+    "name": "The Backyard Kids' New Year's Eve Party at Bailey Brewing",
+    "venue": "Bailey Brewing Co, 9861 West Swan Rd",
+    "suburb": "Henley Brook",
+    "area": "Swan Valley",
+    "categories": [
+      "family"
+    ],
+    "price_from": 20,
+    "price_text": "$20pp including a drink and a kids NYE party pack",
+    "time": "5:00pm – 9:00pm",
+    "includes": [
+      "Kids disco",
+      "Bouncy castle and monster slide",
+      "Lawn games",
+      "8pm kids countdown"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages",
+    "url": "https://events.humanitix.com/the-backyard-kids-nye-party",
+    "featured": false,
+    "blurb": "A backyard-style family evening at the brewery with an 8pm kids countdown."
+  },
+  {
+    "slug": "valley-social-nye-party",
+    "name": "New Year's Eve Party at Valley Social",
+    "venue": "Valley Social, 8731 West Swan Rd",
+    "suburb": "Henley Brook",
+    "area": "Swan Valley",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 48.5,
+    "price_text": "$48.50 general admission; dinner bookings separate",
+    "time": "Dinner seatings 6–8pm; party from 7:30pm",
+    "includes": [
+      "Andrew Winton",
+      "Proud Mary (Creedence Clearwater Revival tribute)",
+      "Support act TBC"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.trybooking.com/events/landing/1653737",
+    "featured": false,
+    "blurb": "A three-act live music night with an optional long-table dinner."
+  },
+  {
+    "slug": "guildford-hotel-nye",
+    "name": "New Year's Eve at The Guildford Hotel",
+    "venue": "The Guildford Hotel, 159 James St",
+    "suburb": "Guildford",
+    "area": "Swan Valley",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": 99,
+    "price_text": "$99pp drinks package; general reservations available",
+    "time": "Kids party from 5pm; drinks package 8–11pm",
+    "includes": [
+      "Three-hour drinks package",
+      "Roaming canapés",
+      "Silent disco",
+      "Kids party with glow stick disco, face painting and a 7pm balloon drop"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages (kids party early)",
+    "url": "https://theguildfordhotel.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A drinks-package party with a silent disco, plus an early kids party with a 7pm balloon drop."
   }
 ]
