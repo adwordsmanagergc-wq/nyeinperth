@@ -51,3 +51,9 @@ Add an entry to `data/events.json`. Set `"featured": true` to put it in the "Fea
 After launch, submit `https://nyeinperth.com/sitemap.xml` in Google Search Console.
 
 To regenerate `og.png`, open `docs/og.html` at 1200×630 and screenshot it.
+
+## Seasons and past events
+
+The guide pages target `CONFIG["year"]` (2027). Every event without a `season` ran on `CONFIG["past_year"]` (2026) and is shown as a past event: a "Past event" badge, a thank you note, no booking button and no offer in the schema.
+
+To list an event for the coming NYE, add `"season": 2027` to its entry in `data/events.json`, update its price, times and URL, then rebuild. It moves into "New Year's Eve 2027 events", with its Book button and offer schema back on.

@@ -28,8 +28,9 @@ CONFIG = {
     # Stripe Payment Link (or similar) for the $450 + GST listing fee. While it still contains
     # "YOUR_", submitters see a thank-you message and you email them an invoice instead.
     "payment_link": "https://buy.stripe.com/YOUR_PAYMENT_LINK",
-    "year": 2026,
-    "next_year": 2027,
+    "year": 2027,                 # the New Year's Eve the guide pages target
+    "next_year": 2028,
+    "past_year": 2026,            # events with no "season" in events.json ran on this NYE
 }
 
 ROOT = Path(__file__).parent
@@ -100,6 +101,135 @@ SLOTS = {"main": "quay", "river": "nye2020", "quay": "skyline", "party": "nye201
 CAT_PHOTO = {"cruise": "river", "dining": "quay", "fine-dining": "quay", "party": "party", "vantage": "main"}
 
 
+PY = CONFIG["past_year"]
+CITY, IN_CITY = "Perth", "in Perth"
+
+
+def nye_day(y):
+    return date(y, 12, 31).strftime("%A")
+
+
+NYE_DAY = nye_day(Y)
+
+
+def is_past(e):
+    """Events are past unless events.json gives them "season": <current year>."""
+    return e.get("season", PY) < Y
+
+
+def tidy(text):
+    """Drop 'still to be confirmed' wording from events that have already finished."""
+    text = re.sub(r"[;,]?\s*(?:\b%d )?(?:prices? |pricing |times? |details )?(?:still )?TBC\b" % PY, "", text)
+    text = text.replace(" \u2014 ", ", ")
+    return re.sub(r"\(\s*\)", "", text).replace(" )", ")").strip()
+
+
+STALE = re.compile(r"still to come|presale|on sale|book early|so book|book now|early bird|get in early|get on the|yet to be|to be confirmed|not (?:yet )?(?:been )?(?:announced|released)|\\bTBC\\b|tickets? (?:are )?(?:now|already)|already (?:out|live)|has confirmed it returns", re.I)
+for _e in EVENTS:
+    if is_past(_e):
+        _keep = [x for x in re.split(r"(?<=[.!?]) (?=[A-Z0-9])", _e["blurb"]) if not STALE.search(x)]
+        _e["blurb"] = " ".join(_keep) or f"Part of our New Year's Eve {PY} guide {IN_CITY}."
+        _e["includes"] = [tidy(x) for x in _e["includes"] if tidy(x)]
+
+
+def event_heading(e):
+    name = e["name"]
+    y = PY if is_past(e) else Y
+    if str(y) in name:
+        return name
+    return f"{name} {y}" if ("NYE" in name or "New Year" in name) and not re.search(r"20\d\d", name) else f"{name}, NYE {y}"
+
+
+def venue_short(e):
+    v = e["venue"].split(",")[0].strip()
+    return v.split("(")[0].strip() if v.count("(") != v.count(")") else v
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower().replace("&", "and").replace("'", "")).strip("-")
+
+
+AREA_PREP = {
+    "Howard Smith Wharves": "at", "North Shore": "on the", "Northern Beaches": "on the", "Eastern Suburbs": "in the",
+    "Inner West": "in the", "Inner City": "in the", "Inner North": "in the", "Northern Gold Coast": "on the",
+    "Western Suburbs & Coast": "in the", "South of the River": "", "Swan Valley": "in the", "Sydney CBD": "in the",
+    "Melbourne CBD": "in the", "CBD & Eagle Street": "in the", "Gay Village & Oxford Road": "in the",
+    "Northside & Bayside": "in",
+}
+GENERIC_AREAS = {"North Shore", "Northern Beaches", "Eastern Suburbs", "Inner West", "Inner City", "Inner North",
+                 "Western Suburbs & Coast", "South of the River", "CBD & Eagle Street", "Northside & Bayside"}
+
+
+def area_path(area):
+    return f"/new-years-eve-{slugify(area)}/"
+
+
+def area_events(area):
+    return [e for e in EVENTS if e["area"] == area]
+
+
+def area_in(area):
+    return " ".join(x for x in (AREA_PREP.get(area, "in"), area) if x)
+
+
+def area_name(area):
+    return f"{area}, {CITY}" if area in GENERIC_AREAS else area
+
+
+def area_facts(area):
+    """Facts for an area page, all counted from events.json."""
+    ev = [e for e in area_events(area) if is_past(e)]
+    subs, cats, fw = {}, {}, {}
+    for e in ev:
+        subs[e["suburb"]] = subs.get(e["suburb"], 0) + 1
+        for c in e["categories"]:
+            cats[c] = cats.get(c, 0) + 1
+        f = e["fireworks"]
+        if not re.search(r"not stated|check|no view stated|not advertised|tbc", f, re.I):
+            fw[f] = fw.get(f, 0) + 1
+    top = lambda d, n: [k for k, _ in sorted(d.items(), key=lambda kv: -kv[1])[:n]]
+    prices = sorted(e["price_from"] for e in ev if e.get("price_from"))
+    free = sum(1 for e in ev if e.get("price_from") == 0)
+    return ev, top(subs, 5), cats, [(k, fw[k]) for k in top(fw, 3)], prices, free
+
+
+def listing(words_):
+    words_ = list(words_)
+    return words_[0] if len(words_) == 1 else ", ".join(words_[:-1]) + " and " + words_[-1]
+
+
+def area_copy(area):
+    ev, subs, cats, fw, prices, free = area_facts(area)
+    where = area_in(area)
+    kinds = [f"{cats[c]} {label}" for c, label in (("dining", "dinners"), ("party", "parties"), ("cruise", "cruises"),
+             ("rooftop", "rooftops"), ("beach-club", "beach clubs"), ("family", "family-friendly options")) if cats.get(c, 0) > 1]
+    suburbs = f" It covers {listing(subs)}." if len(subs) > 1 else ""
+    unit = " (approximate AUD)" if CITY == "Bali" else ""
+    cost = ""
+    if prices:
+        cost = (f"Starting prices ran from {money(prices[0])} to {money(prices[-1])} per person{unit} for NYE {PY}"
+                if prices[0] != prices[-1] else f"Starting prices were {money(prices[0])} per person{unit} for NYE {PY}")
+        cost += f", and {free} {'was' if free == 1 else 'were'} free." if free else "."
+    elif free:
+        cost = f"{free} of the NYE {PY} events were free."
+    intro = (f"Planning New Year's Eve {Y} {where}? Start here.{suburbs} Our NYE {PY} guide had {len(ev)} events {where}"
+             + (f", including {listing(kinds)}" if kinds else "") + f". Those nights have finished, but the same venues are a good place to start for {Y}.")
+    faq = [
+        (f"What's on {where} for New Year's Eve {Y}?",
+         f"Venues have not released most NYE {Y} events yet. They usually go on sale from around October. On NYE {PY}, {listing([escape(e['name']) for e in ev[:3]])} were among the {len(ev)} events we listed {where}. New {Y} events are added to this page as they are listed."),
+        (f"How much does New Year's Eve {where} cost?",
+         (cost + f" Use that as a guide only, because {Y} prices are set by each venue.") if cost else f"Most venues {where} did not publish a price for NYE {PY}. Contact the venue for {Y} prices."),
+    ]
+    if fw:
+        faq.append((f"Can you see fireworks {where}?",
+                    f"It depends on the venue. For NYE {PY}, the most common descriptions {where} were: " + "; ".join(f"{escape(k)} ({n})" for k, n in fw)
+                    + f". Always ask the venue about its own view before you book for {Y}."))
+    return ev, intro, cost, faq
+
+
+AREA_PAGES = [a for a in sorted({e["area"] for e in EVENTS}) if not a.startswith("On the ") and len(area_events(a)) >= 4]
+
+
 def j(obj):
     return json.dumps(obj, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
@@ -147,7 +277,7 @@ def countdown(size="lg", label=None):
 
 
 def deadline():
-    return f'<p class="cd-deadline">{icon("clock")} Midnight AWST, Thursday 31 December {Y}</p>'
+    return f'<p class="cd-deadline">{icon("clock")} Midnight AWST, {NYE_DAY} 31 December {Y}</p>'
 
 
 # --------------------------------------------------------------------------------------
@@ -233,7 +363,7 @@ def layout(path, title, description, body, schema=None, og_type="website", activ
 <li><a href="/about/">About NYE in Perth</a></li>
 <li><a href="mailto:{CONFIG['contact_email']}">{CONFIG['contact_email']}</a></li></ul></div>
 </div>
-<p class="fine">NYE in Perth is an independent guide and is not affiliated with the City of Perth, Visit Perth or any official New Year's Eve event. Prices and details are supplied by venues or based on published information and may change. Prices marked "2025" are last year's published prices and are still to be confirmed for {Y}. Always confirm with the venue before booking. We acknowledge the Whadjuk Noongar people, the Traditional Custodians of Boorloo (Perth) and the Derbarl Yerrigan (Swan River). © {Y} {CONFIG['site_name']}.</p>
+<p class="fine">NYE in Perth is an independent guide and is not affiliated with the City of Perth, Visit Perth or any official New Year's Eve event. Prices and details are supplied by venues or based on published information and may change. Past event prices are from NYE 2026 or, where marked, 2025, and are a guide only. Always confirm with the venue before booking. We acknowledge the Whadjuk Noongar people, the Traditional Custodians of Boorloo (Perth) and the Derbarl Yerrigan (Swan River). © {Y} {CONFIG['site_name']}.</p>
 <p class="fine credits">Photography via Wikimedia Commons. {credits}</p>
 </div></footer>
 <div class="grain" aria-hidden="true"></div>
@@ -270,17 +400,30 @@ def card(e, i):
     loc = e["suburb"] if e["suburb"] in e["area"] else f'{e["suburb"]}, {e["area"]}'
     rank = 2 if e.get("priority") else 1 if e.get("featured") else 0
     label = '<span class="ev-feat ev-prio">Priority</span>' if e.get("priority") else '<span class="ev-feat">Featured</span>' if e.get("featured") else ""
+    past = is_past(e)
+    if past:
+        label = f'<span class="ev-past">Past event · NYE {PY}</span>'
+        price_html = price_html.replace("from, per person", f"NYE {PY} price, pp").replace("ticket required", f"on NYE {PY}").replace("see details", f"on NYE {PY}").replace("see entry details", f"on NYE {PY}").replace("see venue", "price not listed").replace("TBA", "n/a")
+    action = (f'<a class="btn btn-ghost btn-sm ev-book" href="/events/{e["slug"]}/">Look back</a>' if past else
+              f'<a class="btn btn-gold btn-sm ev-book" href="{e["url"]}" target="_blank" rel="noopener sponsored">Book {icon("arrow-up-right")}</a>')
     return f"""<article class="ev reveal{' is-prio' if e.get('priority') else ' is-feat' if e.get('featured') else ''}" style="--i:{i % 6};view-transition-name:ev-{e['slug']}" data-cats="{cats}" data-area="{escape(e['area'])}" data-price="{price if price is not None else ''}" data-featured="{rank}" data-order="{i}" data-search="{escape(search)}">
 <div class="ev-top"><span class="ev-loc">{icon("map-pin")} {escape(loc)}</span>{label}</div>
 <h3><a class="ev-link" href="/events/{e['slug']}/">{escape(e['name'])}</a></h3>
 <p>{escape(e['blurb'])}</p>
-<ul class="ev-tags"><li class="ev-fw">{icon("sparkle")} {escape(e['fireworks'])}</li>{tags}</ul>
+<ul class="ev-tags"><li class="ev-fw">{icon("sparkle")} {escape(tidy(e['fireworks']) or 'Not stated')}</li>{tags}</ul>
 <div class="ev-foot"><div class="ev-price">{price_html}</div>
-<a class="btn btn-gold btn-sm ev-book" href="{e['url']}" target="_blank" rel="noopener sponsored">Book {icon("arrow-up-right")}</a></div>
+{action}</div>
 </article>"""
 
 
 def directory(events, heading, sub, show_filters=True, anchor="directory"):
+    upcoming = [e for e in events if not is_past(e)]
+    past_events = [e for e in events if is_past(e)]
+    lead = upcoming_block(upcoming)
+    if not past_events:
+        return lead
+    events = past_events
+    sub = f"{sub} <b>Every event below is a past event from NYE {PY} and has finished.</b> Use them as a guide while {Y} events are announced."
     used = []
     for e in events:
         for c in e["categories"]:
@@ -301,7 +444,7 @@ def directory(events, heading, sub, show_filters=True, anchor="directory"):
 <div class="chips" role="group" aria-label="Filter by type">{chips}</div>
 <p class="count" aria-live="polite"></p>""" if show_filters else ""
     cards = "".join(card(e, i) for i, e in enumerate(events))
-    return f"""<section class="sec" id="{anchor}" data-directory><div class="wrap">
+    return lead + f"""<section class="sec" id="{anchor}" data-directory><div class="wrap">
 <div class="sec-head split"><h2 class="reveal">{heading}</h2><p class="reveal" style="--i:1">{sub}</p></div>
 {filters}
 <div class="ev-grid">{cards}</div>
@@ -348,15 +491,15 @@ def crumb_html(*pairs):
 # --------------------------------------------------------------------------------------
 FAQ = [
     (f"What time are the Perth New Year's Eve fireworks in {Y}?",
-     f"In 2025 the City of Perth ran two displays over the Swan River at Elizabeth Quay: a family fireworks show at 8:30pm (about 12 to 15 minutes) and the main show at midnight. The {Y} program is still to be announced, but the same format is expected on Thursday 31 December {Y}. Mandurah and Rockingham hold their own shows at 9pm and midnight, and Rottnest has an early family display over Thomson Bay."),
+     f"In 2025 the City of Perth ran two displays over the Swan River at Elizabeth Quay: a family fireworks show at 8:30pm (about 12 to 15 minutes) and the main show at midnight. The {Y} program is still to be announced, but the same format is expected on {NYE_DAY} 31 December {Y}. Mandurah and Rockingham hold their own shows at 9pm and midnight, and Rottnest has an early family display over Thomson Bay."),
     ("Where is the best place to watch the Perth NYE fireworks?",
      "The closest free views are at Elizabeth Quay, Barrack Square, the Supreme Court Gardens and the foreshore along Birdiya Drive and Langley Park. Views from South Perth and Kings Park can be partly blocked. For a guaranteed spot without arriving hours early, book a riverside dinner such as The Reveley or 6HEAD, a river cruise, or a ticketed party with a view."),
     ("Are the Perth New Year's Eve fireworks free?",
      "Yes. New Year's Eve in the City at Elizabeth Quay is free and you don't need a ticket. The Mandurah, Rockingham, Mindarie and Rottnest fireworks are free too, although on Rottnest you still need a ferry ticket. Some venues with their own midnight fireworks, like Gloucester Park and the SNACK festival, are ticketed."),
     ("Is there a New Year's Eve cruise on the Swan River?",
-     "Yes. Captain Cook Cruises runs a NYE cruise on the Swan River from 8pm to 12:30am, priced at $279 per adult for 2026, with dinner, a DJ and the midnight countdown on the water. Further south, Mandurah has family-friendly cruises that stop for the 9pm fireworks from about $65. Cruises are limited in Perth, so book early. See our <a href=\"/new-years-eve-cruises-perth/\">NYE cruises in Perth</a> list."),
+     "Yes. For NYE 2026, Captain Cook Cruises ran a cruise on the Swan River from 8pm to 12:30am, priced at $279 per adult, with dinner, a DJ and the midnight countdown on the water. Further south, Mandurah has family-friendly cruises that stop for the 9pm fireworks from about $65. Cruises are limited in Perth, so book early. See our <a href=\"/new-years-eve-cruises-perth/\">NYE cruises in Perth</a> list."),
     ("Where can I have dinner with a fireworks view in Perth?",
-     "Elizabeth Quay is the place for a fireworks dinner. The Reveley (about $89pp in 2025), 6HEAD ($395 for 2026), The Island and Hearth at The Ritz-Carlton all sit on or beside the quay. C Restaurant revolves 33 floors above the CBD, and Fraser's in Kings Park looks over the city and river. See our <a href=\"/new-years-eve-dinner-perth/\">NYE dinners in Perth</a> list."),
+     "Elizabeth Quay is the place for a fireworks dinner. The Reveley (about $89pp in 2025), 6HEAD ($395 in 2026), The Island and Hearth at The Ritz-Carlton all sit on or beside the quay. C Restaurant revolves 33 floors above the CBD, and Fraser's in Kings Park looks over the city and river. See our <a href=\"/new-years-eve-dinner-perth/\">NYE dinners in Perth</a> list."),
     ("What time should I arrive at Elizabeth Quay?",
      "The riverside zones opened from about 5pm in 2025. For a front spot for the 8:30pm family fireworks, arrive in the late afternoon. The quay gets very crowded before midnight, so the Birdiya Drive foreshore and Langley Park are good back-ups with more space."),
     ("Is public transport free on New Year's Eve in Perth?",
@@ -456,7 +599,7 @@ def pill(t):
 # --------------------------------------------------------------------------------------
 def marquee():
     links = "".join(
-        f'<a href="/?area={escape(a)}#directory">{escape(a)}</a>{icon("sparkle")}' for a in AREAS
+        f'<a href="{area_path(a) if a in AREA_PAGES else f"/?area={escape(a)}#directory"}">{escape(a)}</a>{icon("sparkle")}' for a in AREAS
     )
     dup = re.sub(r'<a ', '<a tabindex="-1" ', links)
     return f"""<nav class="marquee" aria-label="Browse events by area"><div class="mq-track">{links}</div><div class="mq-track" aria-hidden="true">{dup}</div></nav>"""
@@ -474,30 +617,30 @@ def priority_spotlight(prio):
         cells += f"""<article class="pr pr-{i} reveal" style="--i:{i}">
 <div class="pr-media">{img(photo, "", sizes="(max-width: 900px) 100vw, 60vw")}</div>
 <div class="pr-copy">
-<span class="pr-kicker">{icon("star")} Priority listing</span>
+<span class="pr-kicker">{icon("star")} {f"Past event · NYE {PY}" if is_past(e) else "Priority listing"}</span>
 <h3><a href="/events/{e['slug']}/">{escape(e['name'])}</a></h3>
 <p class="pr-loc">{icon("map-pin")} {escape(loc)} · {icon("sparkle")} {escape(e['fireworks'])}</p>
 <p class="pr-blurb">{escape(e['blurb'])}</p>
 <ul class="pr-inc">{inc}</ul>
 <div class="pr-foot"><span class="pr-price">{price}<small>{escape(e['price_text'])}</small></span>
-<span class="pr-ctas"><a class="btn btn-gold btn-sm" href="{e['url']}" target="_blank" rel="noopener sponsored">Book {icon("arrow-up-right")}</a><a class="btn btn-ghost btn-sm" href="/events/{e['slug']}/">Details</a></span></div>
+<span class="pr-ctas">{"" if is_past(e) else f'<a class="btn btn-gold btn-sm" href="{e["url"]}" target="_blank" rel="noopener sponsored">Book {icon("arrow-up-right")}</a>'}<a class="btn btn-ghost btn-sm" href="/events/{e['slug']}/">Details</a></span></div>
 </div></article>"""
     return f"""<section class="sec sec--prio" aria-labelledby="prio-h"><div class="wrap">
-<div class="sec-head split"><h2 id="prio-h" class="reveal">Priority listings</h2><p class="reveal" style="--i:1">Hand-picked NYE {Y} events with tickets on sale now. Venues can <a href="/list-your-event/">claim a priority spot</a>.</p></div>
+<div class="sec-head split"><h2 id="prio-h" class="reveal">NYE {PY} highlights</h2><p class="reveal" style="--i:1">Three nights that helped make NYE {PY}. They have finished. Venues can <a href="/list-your-event/">claim a priority spot for {Y}</a>.</p></div>
 <div class="prio">{cells}</div></div></section>"""
 
 
 def featured_rail(featured):
     cards = "".join(
         f"""<a class="rc reveal" style="--i:{i};--gx:{(i * 37) % 100}%;--gy:{(i * 53) % 100}%" href="/events/{e['slug']}/">
-<span class="rc-loc">{icon("map-pin")} {escape(e['suburb'])}</span>
+<span class="rc-loc">{icon("map-pin")} {escape(e['suburb'])}</span>{f'<span class="ev-past">Past event · NYE {PY}</span>' if is_past(e) else ""}
 <h3>{escape(e['name'])}</h3>
 <p>{escape(e['blurb'])}</p>
 <span class="rc-foot"><span class="rc-price">{money(e['price_from']) if e['price_from'] is not None else 'TBA'}</span><span class="rc-fw">{icon("sparkle")} {escape(e['fireworks'])}</span></span>
 </a>""" for i, e in enumerate(featured)
     )
     return f"""<section class="sec sec--rail"><div class="wrap rail-head">
-<h2 class="reveal">Featured this year</h2>
+<h2 class="reveal">Featured on NYE {PY}</h2>
 <div class="rail-btns"><button class="icon-btn" data-rail="-1" aria-label="Previous featured events">{icon("arrow-left")}</button><button class="icon-btn" data-rail="1" aria-label="Next featured events">{icon("arrow-right")}</button></div>
 </div>
 <div class="rail" data-rail-track tabindex="0" role="region" aria-label="Featured events">{cards}</div></section>"""
@@ -564,8 +707,8 @@ def page_home():
     n = len(EVENTS)
     h1 = words("NYE in Perth", start=0) + " " + words(str(Y), accent={str(Y)}, start=3)
     body = f"""
-{hero("main", h1, f"NYE in Perth, sorted: {n} dinners, cruises, parties and free fireworks spots for Perth New Year's Eve. Compare and book direct.",
-      f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/perth-fireworks-vantage-points/">Vantage points</a></div>'
+{hero("main", h1, f"Plan New Year's Eve {Y} in Perth: dinners, cruises, parties and free fireworks spots for Perth New Year's Eve. Every NYE {PY} event is now a past event, and {Y} events are added as they are announced.",
+      f'<a class="btn btn-gold" href="#directory">See the NYE {PY} events {ARROW}</a><a class="btn btn-ghost" href="/perth-fireworks-vantage-points/">Vantage points</a></div>'
       f'<div><button type="button" class="list-pill" data-open-list>{icon("megaphone-simple")}<span>List your event <b>from ${P} + GST</b></span></button>',
       aside=countdown("lg") + deadline(), pos="60% 40%")}
 <dialog class="list-modal" id="list-modal" aria-labelledby="hero-list-title">
@@ -573,10 +716,12 @@ def page_home():
 {quick_form("hero-list", "List your NYE event")}
 </dialog>
 {marquee()}
+{area_links()}
+{thanks_home()}
 {priority_spotlight(prio)}
 {featured_rail(featured)}
 {bento()}
-{directory(ordered, f"Every Perth NYE {Y} event", "Filter by type, area or budget. Every listing shows the price, what's included and which fireworks you'll see.")}
+{directory(ordered, f"Every Perth NYE {PY} event", "Filter by type, area or budget. Every listing shows the published price, what was included and the fireworks view.")}
 {night_story("The night, hour by hour", f"Scroll through 31 December. Timings are based on New Year's Eve 2025, and the City of Perth confirms the {Y} program closer to the night.")}
 {vantage_teaser()}
 {list_band()}
@@ -585,10 +730,10 @@ def page_home():
     return layout(
         "/",
         f"NYE in Perth {Y}: New Year's Eve Fireworks, Events & Dinners",
-        f"NYE in Perth {Y}: the live countdown, 8:30pm and midnight fireworks times over the Swan River, the best vantage points and {n} New Year's Eve dinners, cruises and parties.",
+        f"NYE in Perth {Y}: the live countdown, 8:30pm and midnight fireworks times over the Swan River, the best vantage points plus New Year's Eve dinners, cruises and parties.",
         body,
         head_extra=f'<link rel="preload" as="image" href="/img/{PHOTOS[SLOTS["main"]]["file"]}-1920.webp" imagesrcset="/img/{PHOTOS[SLOTS["main"]]["file"]}-960.webp 960w, /img/{PHOTOS[SLOTS["main"]]["file"]}-1920.webp {PHOTOS[SLOTS["main"]]["w"]}w" imagesizes="100vw">',
-        schema=[item_list(ordered, f"Perth New Year's Eve {Y} events"), faq_schema(FAQ),
+        schema=[item_list(ordered, f"Perth New Year's Eve {PY} past events"), faq_schema(FAQ),
                 {"@context": "https://schema.org", "@type": "Organization", "name": CONFIG["site_name"], "url": URL + "/",
                  "logo": URL + "/favicon.svg", "email": CONFIG["contact_email"]}],
     )
@@ -601,7 +746,7 @@ CATEGORY_PAGES = [
         "title": f"NYE Dinner Perth {Y}: New Year's Eve Restaurants with Fireworks Views",
         "h1": ("New Year's Eve dinners in Perth", None),
         "short": "Elizabeth Quay tables, NYE degustations and early sittings with a view of the fireworks.",
-        "desc": f"The best New Year's Eve dinners in Perth {Y}: Elizabeth Quay restaurants with fireworks views, NYE degustations, family sittings and set menus, with prices and booking links.",
+        "desc": f"The best New Year's Eve dinners in Perth {Y}: Elizabeth Quay restaurants with fireworks views, NYE degustations, family sittings and set menus. See who was on for NYE {PY} and plan ahead for {Y}.",
         "intro": "A table on Elizabeth Quay is the most comfortable way to watch the Perth fireworks: no jostling for a spot on the grass, and a long dinner while you wait for midnight. Early sittings line up with the 8:30pm family show and cost less, while late sittings carry you through to the midnight fireworks.",
         "tips": ["Book early. Quayside tables with a view sell out first.", "Early sittings are the best-value way to see the 8:30pm fireworks.", "Ask whether your table has a fireworks view or only the venue does.", "Allow extra travel time, as road closures around the quay start from 2pm."],
     },
@@ -611,7 +756,7 @@ CATEGORY_PAGES = [
         "title": f"NYE Cruises Perth {Y}: Swan River & Mandurah New Year's Eve Cruises",
         "h1": ("New Year's Eve cruises in Perth", None),
         "short": "A Swan River dinner cruise through midnight, plus Mandurah fireworks cruises for families.",
-        "desc": f"Compare New Year's Eve cruises in Perth for {Y}: a Swan River dinner cruise through midnight, plus Mandurah fireworks cruises for families, with prices and booking links.",
+        "desc": f"Compare New Year's Eve cruises in Perth for {Y}: a Swan River dinner cruise through midnight, plus Mandurah fireworks cruises for families. See who was on for NYE {PY} and plan ahead for {Y}.",
         "intro": "Perth has only a handful of ticketed NYE cruises, so they're worth booking early. The Swan River dinner cruise stays on the water through the midnight countdown, while the Mandurah boats tour the canal Christmas lights and stop for the 9pm fireworks, which suits families.",
         "tips": ["Check the boarding jetty and return time, as the city is busy after midnight.", "Free Transperth travel starts at 12:01am, handy after a late cruise.", "Mandurah cruises finish around 9:15pm, so they work well with kids.", "The Swan River dinner cruise is 18+. Check the age rules before booking."],
     },
@@ -621,7 +766,7 @@ CATEGORY_PAGES = [
         "title": f"NYE Parties Perth {Y}: Best New Year's Eve Parties, Rooftops & Festivals",
         "h1": ("The best New Year's Eve parties in Perth", None),
         "short": "SNACK festival, CBD rooftops, Leederville, Northbridge, Fremantle and beach bars, with prices and tickets.",
-        "desc": f"Perth's best New Year's Eve parties for {Y}: SNACK festival, CBD rooftops, Leederville, Northbridge, Fremantle and beach bars, with prices, inclusions and tickets.",
+        "desc": f"Perth's best New Year's Eve parties for {Y}: SNACK festival, CBD rooftops, Leederville, Northbridge, Fremantle and beach bars. See who was on for NYE {PY} and plan ahead for {Y}.",
         "intro": "From the SNACK festival in Claremont to rooftop bars in the CBD and beach bars in Scarborough and Fremantle, these are the best NYE parties in Perth. Some sit right on the river with a view of the fireworks. Others are clubs, pubs and precinct parties where midnight is just part of the night.",
         "tips": ["Many parties release tickets in tiers, so the first release is the cheapest.", "Check whether drinks are included or pay-as-you-go.", "Most parties are 18+ with ID checks.", "Want the fireworks too? Pick a party near Elizabeth Quay or on the river."],
     },
@@ -658,35 +803,39 @@ def page_category(c):
     events.sort(key=lambda e: (not e.get("priority"), not e.get("featured"), e["price_from"] if e["price_from"] is not None else 1e9))
     h1 = words(c["h1"][0]) + " " + words(str(Y), accent={str(Y)}, start=len(c["h1"][0].split()))
     body = f"""
-{hero(c["photo"], h1, c["short"], f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your event</a>',
+{hero(c["photo"], h1, c["short"], f'<a class="btn btn-gold" href="#directory">See the NYE {PY} events {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your event</a>',
       aside=countdown("md") + deadline(), kind="page", pos=c["pos"], crumbs=crumb_html(("Home", "/"), (c["h1"][0], c["path"])))}
 {lede(c["intro"], c["tips"], "Booking tips", c["more"].format(link=home_link(c["anchor"])))}
-{directory(events, f"{len(events)} options, compared", "Prices are per person, from published packages. Confirm the current price with the venue.")}
+{directory(events, f"{len(events)} events from NYE {PY}", f"Prices are per person, as published for NYE {PY}.")}
 {list_band()}"""
     return layout(
         c["path"], c["title"] + " | NYE in Perth", c["desc"], body,
         head_extra=f'<link rel="preload" as="image" href="/img/{PHOTOS[SLOTS[c["photo"]]]["file"]}-1920.webp" imagesrcset="/img/{PHOTOS[SLOTS[c["photo"]]]["file"]}-960.webp 960w, /img/{PHOTOS[SLOTS[c["photo"]]]["file"]}-1920.webp {PHOTOS[SLOTS[c["photo"]]]["w"]}w" imagesizes="100vw">',
-        schema=[item_list(events, c["h1"][0]), breadcrumbs(("Home", "/"), (c["h1"][0], c["path"]))],
+        schema=[item_list(events, f"{c['h1'][0]}: NYE {PY} past events"), breadcrumbs(("Home", "/"), (c["h1"][0], c["path"]))],
     )
 
 
 def page_event(e):
     path = f"/events/{e['slug']}/"
+    past = is_past(e)
+    EY = PY if past else Y
+    venue = e["venue"].split(",")[0]
+    e = {**e, "price_text": tidy(e["price_text"]), "time": tidy(e["time"]), "fireworks": tidy(e["fireworks"]) or "Not stated"} if past else e
     inc = "".join(f'<li class="reveal" style="--i:{i}">{icon("check")}<span>{escape(x)}</span></li>' for i, x in enumerate(e["includes"]))
     cats = ", ".join(CATEGORY_LABELS.get(c, c) for c in e["categories"])
     related = [x for x in EVENTS if x["slug"] != e["slug"] and (x["area"] == e["area"] or set(x["categories"]) & set(e["categories"]))][:3]
     photo = next((CAT_PHOTO[c] for c in e["categories"] if c in CAT_PHOTO), "main")
     offer = {"@type": "Offer", "url": e["url"], "priceCurrency": "AUD", "availability": "https://schema.org/InStock",
-             "validFrom": f"{Y}-01-01"}
+             "validFrom": f"{EY}-01-01"}
     if e["price_from"] is not None:
         offer["price"] = e["price_from"]
     schema = {
         "@context": "https://schema.org",
         "@type": "Event",
-        "name": f"{e['name']}: New Year's Eve {Y}",
+        "name": f"{e['name']}: New Year's Eve {EY}",
         "description": e["blurb"] + " Includes: " + "; ".join(e["includes"]) + ".",
-        "startDate": f"{Y}-12-31",
-        "endDate": f"{NY}-01-01",
+        "startDate": f"{EY}-12-31",
+        "endDate": f"{EY + 1}-01-01",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "image": [f"{URL}/img/{PHOTOS[SLOTS[photo]]['file']}-1920.webp", f"{URL}/og.jpg"],
@@ -697,37 +846,43 @@ def page_event(e):
         "organizer": {"@type": "Organization", "name": e["venue"].split(",")[0], "url": e["url"]},
         "offers": offer,
     }
+    if past:
+        del schema["offers"]   # finished, so nothing is on sale
     price_big = "Free" if e["price_from"] == 0 else money(e["price_from"]) if e["price_from"] else "TBA"
     body = f"""
 {hero(photo, words(e['name']), escape(e['blurb']),
-      f'<a class="btn btn-gold" href="{e["url"]}" target="_blank" rel="noopener sponsored">Book with the venue {icon("arrow-up-right")}</a><a class="btn btn-ghost" href="/#directory">All events</a>',
+      (f'<a class="btn btn-gold" href="/">Plan NYE {Y} {ARROW}</a><a class="btn btn-ghost" href="/nye-{PY}/">All NYE {PY} events</a>' if past else
+       f'<a class="btn btn-gold" href="{e["url"]}" target="_blank" rel="noopener sponsored">Book with the venue {icon("arrow-up-right")}</a><a class="btn btn-ghost" href="/#directory">All events</a>'),
       kind="page", crumbs=crumb_html(("Home", "/"), ("Events", "/#directory"), (e["name"], path)))}
+{thanks_event(e) if past else ""}
 <section class="sec sec--tight"><div class="wrap event-layout">
 <div class="event-main">
-<h2 class="reveal">What's included</h2>
+<h2 class="reveal">{"What was included" if past else "What's included"}</h2>
 <ul class="ticks ticks--lg">{inc}</ul>
 <div class="prose reveal">
 <h2>About {escape(e['name'])}</h2>
-<p>{escape(e['name'])} is at {escape(e['venue'])} in {escape(e['suburb'])} ({escape(e['area'])}). It's one of the {escape(cats.lower())} options for New Year's Eve {Y} in Perth. Fireworks: <b>{escape(e['fireworks'])}</b>. Age: <b>{escape(e['age'])}</b>.</p>
-<p>Still deciding? Compare it with {home_link(EVENTS.index(e))} or browse <a href="/perth-fireworks-vantage-points/">fireworks vantage points around Perth</a>. For the night itself, check the <a href="/plan-your-night/">fireworks timeline and transport tips</a>.</p>
-<p class="notice">Details are based on the venue's published NYE information and can change. Confirm the price, times and inclusions with {escape(e['venue'].split(',')[0])} before booking. Are you the venue? <a href="/list-your-event/">Claim and upgrade this listing</a>.</p>
+<p>{escape(e['name'])} {'was' if past else 'is'} at {escape(e['venue'])} in {escape(e['suburb'])} ({escape(e['area'])}). {"It was" if past else "It's"} one of the {escape(cats.lower())} options for New Year's Eve {EY} in Perth. Fireworks: <b>{escape(e['fireworks'])}</b>. Age: <b>{escape(e['age'])}</b>.</p>
+{"" if past else f"""<p>Still deciding? Compare it with {home_link([x["slug"] for x in EVENTS].index(e["slug"]))} or browse <a href="/perth-fireworks-vantage-points/">fireworks vantage points around Perth</a>. For the night itself, check the <a href="/plan-your-night/">fireworks timeline and transport tips</a>.</p>"""}
+{f'<p>Planning ahead? See <a href="{area_path(e["area"])}">New Year&#39;s Eve {Y} {escape(area_in(e["area"]))}</a>.</p>' if e["area"] in AREA_PAGES else ""}
+{past_notice(e) if past else f"""<p class="notice">Details are based on the venue's published NYE information and can change. Confirm the price, times and inclusions with {escape(venue_short(e))} before booking. Are you the venue? <a href="/list-your-event/">Claim and upgrade this listing</a>.</p>"""}
 </div></div>
 <aside class="side reveal" style="--i:2">
-<div class="side-price"><b>{price_big}</b><span>{escape(e['price_text'])}</span></div>
-<dl><dt>Date</dt><dd>Thursday 31 December {Y}</dd><dt>Time</dt><dd>{escape(e['time'])}</dd>
+<div class="side-price"><b>{price_big}</b><span>{escape(e['price_text'])}{f' (NYE {PY} price, event finished)' if past else ''}</span></div>
+<dl><dt>Date</dt><dd>{nye_day(EY)} 31 December {EY}</dd><dt>Time</dt><dd>{escape(e['time'])}</dd>
 <dt>Where</dt><dd>{escape(e['venue'])}</dd><dt>Fireworks</dt><dd>{escape(e['fireworks'])}</dd><dt>Age</dt><dd>{escape(e['age'])}</dd></dl>
-<a class="btn btn-gold btn-block" href="{e['url']}" target="_blank" rel="noopener sponsored">Book with the venue {icon("arrow-up-right")}</a>
-{countdown("sm")}
+{f'<a class="btn btn-ghost btn-block" href="{e["url"]}" target="_blank" rel="noopener sponsored nofollow">Venue or event website {icon("arrow-up-right")}</a>' if past else f'<a class="btn btn-gold btn-block" href="{e["url"]}" target="_blank" rel="noopener sponsored">Book with the venue {icon("arrow-up-right")}</a>'}
+{countdown("sm", f"until New Year's Eve {Y}")}
 </aside>
 </div></section>
-<section class="sec"><div class="wrap"><div class="sec-head"><h2 class="reveal">You might also like</h2></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2 class="reveal">{f"More from NYE {PY}" if past else "You might also like"}</h2></div>
 <div class="ev-grid">{''.join(card(x, i) for i, x in enumerate(related))}</div></div></section>
 {list_band()}"""
     return layout(
         path,
-        (f"{e['name']} {Y}" if "NYE" in e["name"] or "New Year" in e["name"] else f"{e['name']} NYE {Y}")
+        event_heading(e) + (" (Past Event)" if past else "")
         + f", {e['suburb']} | NYE in Perth",
-        f"{e['name']} New Year's Eve {Y} in {e['suburb']}: {e['price_text']}. {e['blurb']}"[:300],
+        (f"Past event: {e['name']} was part of New Year's Eve {PY} in {e['suburb']}. See what was on and the NYE {PY} price, then plan New Year's Eve {Y} {IN_CITY}." if past else
+        f"{e['name']} New Year's Eve {EY} in {e['suburb']}: {e['price_text']}. {e['blurb']}"[:300]),
         body, og_type="article", active="/#directory",
         schema=[schema, breadcrumbs(("Home", "/"), ("NYE events", "/#directory"), (e["name"], path))],
     )
@@ -886,7 +1041,7 @@ def page_list():
 <li>{icon("check")}<span>Unlimited edits until 31 December</span></li>
 <li>{icon("check")}<span>Live within one business day</span></li>
 </ul></div>
-<div class="ticket-stub"><span>Valid Oct to Dec {Y}</span><a class="btn btn-gold btn-block" href="#form">List your event {ARROW}</a></div>
+<div class="ticket-stub"><span>Valid to 31 December {Y}</span><a class="btn btn-gold btn-block" href="#form">List your event {ARROW}</a></div>
 </div>
 <div class="ticket ticket-top6 reveal" style="--i:3">
 <div class="ticket-main">
@@ -922,7 +1077,7 @@ def page_list():
 def page_about():
     body = f"""
 {hero("river", words("About NYE in Perth"), "An independent guide to Perth's biggest night on the Swan River, built for people planning it.",
-      f'<a class="btn btn-gold" href="/">Browse events {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your event</a>',
+      f'<a class="btn btn-gold" href="/">See the NYE {PY} events {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your event</a>',
       kind="page", crumbs=crumb_html(("Home", "/"), ("About", "/about/")))}
 <section class="sec sec--tight"><div class="wrap lede">
 <div class="prose reveal">
@@ -972,6 +1127,89 @@ h1 span{{color:#e3ac4c}}p{{font-size:30px;color:#cfc6b4;margin:28px 0 0;line-hei
 </body></html>"""
 
 
+# Photos that are safe to use on any page, in rotation
+PHOTO_KEYS = ["quay", "river", "party", "main"]
+
+
+def upcoming_block(events):
+    if not events:
+        return ""
+    cards = "".join(card(e, i) for i, e in enumerate(events))
+    return f"""<section class="sec" id="nye-{Y}"><div class="wrap">
+<div class="sec-head split"><h2 class="reveal">New Year's Eve {Y} events</h2><p class="reveal" style="--i:1">Confirmed for {NYE_DAY} 31 December {Y}.</p></div>
+<div class="ev-grid">{cards}</div></div></section>"""
+
+
+def thanks_event(e):
+    return f"""<section class="thanks"><div class="wrap"><div class="thanks-in reveal">
+<span class="ev-past">Past event · NYE {PY}</span>
+<h2>Thank you, {escape(venue_short(e))}</h2>
+<p>Thank you to everyone at {escape(e['name'])} for being part of an amazing NYE {PY} {IN_CITY}. This event has finished. We'll add New Year's Eve {Y} details here if the venue lists its next one.</p>
+</div></div></section>"""
+
+
+def past_notice(e):
+    return f"""<p class="notice">This is a past event from New Year's Eve {PY}. Prices, times and inclusions are what was published for that night and are not an offer for {Y}. Are you the venue? <a href="/list-your-event/">Bring this listing back for NYE {Y}</a>.</p>"""
+
+
+def thanks_home():
+    n = sum(1 for e in EVENTS if is_past(e))
+    return f"""<section class="thanks thanks--home" id="thank-you"><div class="wrap"><div class="thanks-in reveal">
+<h2>Thank you for an amazing NYE {PY}</h2>
+<p>To every venue, crew, performer and guest at the {n} events in our NYE {PY} guide: thank you. Those nights have finished and are marked as past events. Next up is New Year's Eve {Y}, on {NYE_DAY} 31 December {Y}.</p>
+<div class="thanks-ctas"><a class="btn btn-gold" href="/nye-{PY}/">See every event we're thanking {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your NYE {Y} event</a></div>
+</div></div></section>"""
+
+
+def area_links():
+    links = "".join(f'<li><a href="{area_path(a)}"><b>{escape(a)}</b><span>New Year\'s Eve {Y}</span></a></li>' for a in AREA_PAGES)
+    return f"""<section class="sec sec--tight" id="areas"><div class="wrap">
+<div class="sec-head split"><h2 class="reveal">New Year's Eve {Y} by area</h2><p class="reveal" style="--i:1">Pick where you want to be at midnight and see what each part of {CITY} is like on the night.</p></div>
+<ul class="areas reveal">{links}</ul></div></section>"""
+
+
+def page_area(a):
+    ev, intro, cost, faq = area_copy(a)
+    photo = PHOTO_KEYS[AREA_PAGES.index(a) % len(PHOTO_KEYS)]
+    title = f"New Year's Eve {area_in(a)}"
+    label = area_name(a)
+    tips = [cost] if cost else []
+    tips += [f"Most venues release NYE tickets from around October, so check back then for {Y}.", "Ask whether a fireworks view is guaranteed for your table or ticket.", "Check transport and road closures before you lock in an area."]
+    body = f"""
+{hero(photo, words(title) + " " + words(str(Y), accent={str(Y)}, start=len(title.split())), f"NYE {Y} events, dinners and parties {escape(area_in(a))}, plus a look back at who made NYE {PY}.",
+      f'<a class="btn btn-gold" href="#directory">See the NYE {PY} events {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your event</a>',
+      aside=countdown("md") + deadline(), kind="page", crumbs=crumb_html(("Home", "/"), (title, area_path(a))))}
+{lede(escape(intro), tips, f"Planning NYE {Y}", f'See <a href="/">{CONFIG["site_name"]} {Y}</a> for the whole city, or read the <a href="/plan-your-night/">fireworks times and transport guide</a>.')}
+{directory(area_events(a), f"NYE {PY} {escape(area_in(a))}", "A look back at who was on.")}
+{faq_block(faq, f"NYE {escape(area_in(a))}", f"Quick answers for New Year's Eve {Y}.")}
+{list_band()}"""
+    return layout(area_path(a), f"New Year's Eve {label} {Y}" + (f": NYE Events & Dinners" if len(label) < 26 else f" | {CONFIG['site_name']}"),
+                  f"New Year's Eve {Y} {area_in(a)}, {CITY}: what to expect, typical prices, fireworks views and the {len(ev)} venues and events that made NYE {PY}.",
+                  body, schema=[faq_schema(faq), item_list(ev, f"Past NYE {PY} events {area_in(a)}"), breadcrumbs(("Home", "/"), (title, area_path(a)))])
+
+
+def page_thanks():
+    groups = ""
+    past = [e for e in EVENTS if is_past(e)]
+    for a in AREAS:
+        rows = "".join(f'<li><a href="/events/{e["slug"]}/">{escape(e["name"])}</a><span>{escape(venue_short(e))}</span></li>' for e in past if e["area"] == a)
+        if rows:
+            groups += f'<section class="ty-group"><h2>{escape(a)}</h2><ul>{rows}</ul></section>'
+    path = f"/nye-{PY}/"
+    body = f"""
+{hero(PHOTO_KEYS[0], words("Thank you for an amazing NYE") + " " + words(str(PY), accent={str(PY)}, start=6),
+      f"Every one of the {len(past)} events in our NYE {PY} guide, with our thanks. These are past events.",
+      f'<a class="btn btn-gold" href="/">Plan NYE {Y} {ARROW}</a><a class="btn btn-ghost" href="/list-your-event/">List your {Y} event</a>',
+      kind="page", crumbs=crumb_html(("Home", "/"), (f"NYE {PY}", path)))}
+<section class="sec sec--tight"><div class="wrap ty">
+<p class="lede-text">To the venues, kitchens, bar teams, crews, DJs, performers, security and everyone who came out: thank you. All of the events below ran in our New Year's Eve {PY} guide and have finished.</p>
+{groups}</div></section>
+{list_band()}"""
+    return layout(path, f"NYE {PY} {IN_CITY}: Past Events and Thank You | {CONFIG['site_name']}",
+                  f"Thank you to all {len(past)} venues and events in our New Year's Eve {PY} guide {IN_CITY}. A list of past NYE {PY} events, and how to plan for {Y}.",
+                  body, schema=[item_list(past, f"Past NYE {PY} events {IN_CITY}"), breadcrumbs(("Home", "/"), (f"NYE {PY}", path))])
+
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -980,6 +1218,9 @@ def build():
              "/plan-your-night/": page_plan(), "/list-your-event/": page_list(), "/about/": page_about()}
     for c in CATEGORY_PAGES:
         pages[c["path"]] = page_category(c)
+    for a in AREA_PAGES:
+        pages[area_path(a)] = page_area(a)
+    pages[f"/nye-{PY}/"] = page_thanks()
     for e in EVENTS:
         pages[f"/events/{e['slug']}/"] = page_event(e)
     for path, html in pages.items():
@@ -998,7 +1239,7 @@ def build():
         shutil.copy(ROOT / "src" / "og.jpg", OUT / "og.jpg")
     (OUT / ".nojekyll").write_text("")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /og.html\n\nSitemap: {URL}/sitemap.xml\n")
-    prio = lambda p: "1.0" if p == "/" else "0.6" if p.startswith("/events/") else "0.8"
+    prio = lambda p: "1.0" if p == "/" else "0.4" if p.startswith("/events/") or p == f"/nye-{PY}/" else "0.8"
     sm = "".join(
         f"<url><loc>{URL}{p}</loc><lastmod>{TODAY}</lastmod><changefreq>weekly</changefreq><priority>{prio(p)}</priority></url>\n"
         for p in pages
